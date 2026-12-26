@@ -81,7 +81,7 @@ const FAQ_ITEMS = [
   },
   {
     q: 'How much does induction hardening cost for Yamunanagar jobs?',
-    a: 'Pricing depends on component weight, size, required case depth, steel grade and quantity. We quote most jobs per kilogram or per piece, with better rates on bulk and repeat orders. Send your drawing or part details on WhatsApp at +91 7900000776 for an exact quotation within 24 hours, along with freight and pickup details for Yamunanagar.',
+    a: 'Pricing depends on component weight, size, required case depth, steel grade and quantity. We quote most jobs per kilogram or per piece, with better rates on bulk and repeat orders. Send your drawing or part details on WhatsApp at +91 79000 00776 for an exact quotation within 24 hours, along with freight and pickup details for Yamunanagar.',
   },
 ];
 
@@ -119,12 +119,6 @@ export default function YamunanagarPage() {
       availability: 'https://schema.org/InStock',
       description: 'Induction hardening job work priced per kg or per piece. Request a custom quotation.',
       url: `${SITE_URL}/contact`,
-    },
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '4.8',
-      bestRating: '5',
-      reviewCount: '127',
     },
   };
 

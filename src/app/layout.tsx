@@ -64,6 +64,7 @@ const organizationSchema = {
   url: SITE_URL,
   logo: `${SITE_URL}/logo.png`,
   telephone: SITE_PHONE_NUMBER,
+  foundingDate: '2005',
   address: {
     '@type': 'PostalAddress',
     streetAddress: '1486/5, Street Number 1, Harkrishan Nagar, Shimlapuri',
@@ -74,8 +75,8 @@ const organizationSchema = {
   },
   geo: {
     '@type': 'GeoCoordinates',
-    latitude: 30.871576,
-    longitude: 75.875935,
+    latitude: 30.86077018,
+    longitude: 75.86673827,
   },
   contactPoint: {
     '@type': 'ContactPoint',
@@ -105,7 +106,10 @@ const organizationSchema = {
     { '@type': 'City', name: 'Khanna' },
     { '@type': 'State', name: 'Punjab' },
   ],
-  sameAs: ['https://thakurindustries.in'],
+  sameAs: [
+    'https://thakurindustries.in',
+    'https://www.google.com/maps/place/?q=place_id:2457170314635238',
+  ],
 };
 
 const serviceSchema = {

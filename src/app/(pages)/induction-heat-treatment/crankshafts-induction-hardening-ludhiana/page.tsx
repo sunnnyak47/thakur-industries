@@ -134,12 +134,6 @@ export default function CrankshaftHardeningSEOPage() {
       description: 'Crankshaft hardening job work priced per piece. Request a custom quotation.',
       url: `${SITE_URL}/contact`,
     },
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '4.8',
-      bestRating: '5',
-      reviewCount: '127',
-    },
   };
 
   const faqSchema = {

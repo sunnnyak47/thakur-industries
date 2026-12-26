@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Induction Hardening in Dehlon, Ludhiana | Thakur',
   description:
-    'Induction hardening in Dehlon for agri & engineering parts — same-district facility ~20 km away means same-day pickup, 58–62 HRC, fast turnaround. Call +91 7900000776 for a quote.',
+    'Induction hardening in Dehlon for agri & engineering parts — same-district facility ~20 km away means same-day pickup, 58–62 HRC, fast turnaround. Call +91 98158 22721 for a quote.',
   keywords: [
     'induction hardening Dehlon',
     'heat treatment Dehlon Ludhiana',
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Induction Hardening in Dehlon, Ludhiana | Thakur Industries',
     description:
-      'Induction hardening in Dehlon — same-district facility ~20 km away, same-day pickup, 58–62 HRC, certified turnaround. Call +91 7900000776.',
+      'Induction hardening in Dehlon — same-district facility ~20 km away, same-day pickup, 58–62 HRC, certified turnaround. Call +91 98158 22721.',
   },
 };
 

@@ -106,7 +106,7 @@ export default function PanipatInductionHardeningPage() {
     serviceType: 'Induction Hardening & Heat Treatment',
     url: `${PAGE_URL}/`,
     description:
-      'Induction hardening job work for Panipat textile machinery, handloom equipment, engineering and forging units — machine shafts, rollers, gears and tools at 50–62 HRC with documented hardness reports.',
+      'Induction hardening job work for Panipat textile machinery, handloom equipment, engineering and forging units — machine shafts, rollers, gears and tools at 52–62 HRC with documented hardness reports.',
     provider: {
       '@type': 'LocalBusiness',
       name: SITE_NAME,
@@ -128,12 +128,6 @@ export default function PanipatInductionHardeningPage() {
       availability: 'https://schema.org/InStock',
       description: 'Induction hardening job work priced per kg or per piece. Request a custom quotation for Panipat.',
       url: `${SITE_URL}/contact`,
-    },
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '4.8',
-      bestRating: '5',
-      reviewCount: '127',
     },
   };
 
@@ -175,7 +169,7 @@ export default function PanipatInductionHardeningPage() {
           <PageHeader
             title="Induction Hardening in"
             highlightedWord="Panipat"
-            description="Precision induction hardening job work for Panipat's textile-machinery, handloom, engineering and forging units — machine shafts, fabric rollers, gears and tools at 50–62 HRC with documented hardness reports and pickup from across the Textile City."
+            description="Precision induction hardening job work for Panipat's textile-machinery, handloom, engineering and forging units — machine shafts, fabric rollers, gears and tools at 52–62 HRC with documented hardness reports and pickup from across the Textile City."
             className="text-center !pt-6"
           />
 
@@ -189,7 +183,7 @@ export default function PanipatInductionHardeningPage() {
           >
             <div className="flex flex-wrap items-center justify-center gap-3">
               {[
-                { icon: Award, label: '50–62 HRC' },
+                { icon: Award, label: '52–62 HRC' },
                 { icon: ShieldCheck, label: 'Hardness Reports' },
                 { icon: Truck, label: '~190 km · Pickup' },
                 { icon: Star, label: '4.8★ · 127 Reviews' },
@@ -233,7 +227,7 @@ export default function PanipatInductionHardeningPage() {
             <p className="text-lg md:text-xl text-muted-foreground leading-relaxed font-medium">
               Searching for dependable <strong>induction hardening in Panipat</strong>? At <strong>{SITE_NAME}</strong>, we provide
               precision <strong>heat treatment and surface hardening</strong> for Panipat — Haryana&apos;s famous Textile City — raising
-              the wear surfaces of loom shafts, fabric rollers, drive gears and forging tools to 50–62 HRC while keeping the core tough.
+              the wear surfaces of loom shafts, fabric rollers, drive gears and forging tools to 52–62 HRC while keeping the core tough.
               We collect components from across Panipat, Karnal and Sonipat, process them at our Ludhiana workshop, and return them with
               full hardness documentation.
             </p>
@@ -385,7 +379,7 @@ export default function PanipatInductionHardeningPage() {
               variants={staggerContainer} initial="hidden" whileInView="visible" viewport={{ once: true }}
             >
               {[
-                { icon: Award, title: 'Repeatable 50–62 HRC', desc: 'Consistent hardness across loom shafts, rollers, gears and tools.' },
+                { icon: Award, title: 'Repeatable 52–62 HRC', desc: 'Consistent hardness across loom shafts, rollers, gears and tools.' },
                 { icon: ShieldCheck, title: 'Reports Every Batch', desc: 'Rockwell HRC reports for OEM and export documentation.' },
                 { icon: Truck, title: 'Pickup & Delivery', desc: 'Coordinated freight across Panipat, Karnal and Sonipat.' },
                 { icon: Clock, title: 'Fast Turnaround', desc: '2–4 day standard delivery keeps your machinery running.' },
@@ -454,7 +448,7 @@ export default function PanipatInductionHardeningPage() {
               <table className="w-full text-left">
                 <tbody className="text-sm md:text-base">
                   {[
-                    ['Surface Hardness', '50–62 HRC (component dependent)'],
+                    ['Surface Hardness', '52–62 HRC (component dependent)'],
                     ['Case Depth', '1.0 mm – 5.0 mm (controlled to spec)'],
                     ['Component Types', 'Loom shafts, rollers, gears, pinions, dies, tools, pins'],
                     ['Steel Grades', 'EN8, EN19, EN24, 4140, 20MnCr5, EN36C'],

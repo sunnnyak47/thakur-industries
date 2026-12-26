@@ -264,7 +264,7 @@ export default function QuenchingProcessPage() {
                         </div>
                          <div className="lg:order-first">
                             <h2 className="text-3xl font-bold mb-4">Ensuring Consistency in Every Job</h2>
-                            <p className="text-muted-foreground text-lg">All quenched components undergo hardness testing, case depth verification, and microstructure inspection. Our Ludhiana-based facility uses ISO-certified procedures to maintain process control and data logging for every batch.</p>
+                            <p className="text-muted-foreground text-lg">All quenched components undergo hardness testing, case depth verification, and microstructure inspection. Our Ludhiana-based facility uses ISO 9001 certified procedures to maintain process control and data logging for every batch.</p>
                         </div>
                     </div>
                 </section>

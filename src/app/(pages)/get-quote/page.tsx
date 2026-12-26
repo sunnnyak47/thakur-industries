@@ -20,7 +20,7 @@ import {
 import PageHeader from '@/components/shared/PageHeader';
 import { JsonLd } from '@/components/shared/JsonLd';
 import { BreadcrumbJsonLd } from '@/components/shared/BreadcrumbJsonLd';
-import { SITE_NAME, SITE_URL, SITE_PHONE_NUMBER } from '@/lib/constants';
+import { SITE_NAME, SITE_URL, SITE_PHONE_NUMBER, SITE_WHATSAPP_NUMBER } from '@/lib/constants';
 import { CTASection } from '@/components/home/CTASection';
 
 const TITLE = 'Induction Hardening Rate Per Kg | Thakur Industries';
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
 };
 
 const WHATSAPP_URL =
-  `https://wa.me/${SITE_PHONE_NUMBER.replace(/\D/g, '')}?text=` +
+  `https://wa.me/${SITE_WHATSAPP_NUMBER.replace(/\D/g, '')}?text=` +
   encodeURIComponent(
     'Hello, please send me your induction hardening rate per kg. Component: ___ Material: ___ Weight/Qty: ___ Required HRC & case depth: ___',
   );
@@ -114,7 +114,7 @@ const materialLinks = [
 ];
 
 const whyUs = [
-  "25+ years in Ludhiana's industrial belt",
+  "20+ years in Ludhiana's industrial belt",
   'Hardness achieved: 55–62 HRC consistently',
   'Case depth range: 0.5mm to 10mm',
   'Serving 500+ manufacturers across Punjab',
@@ -135,7 +135,7 @@ const PRICING_FAQ = [
   {
     question: 'How much does induction hardening cost per kg?',
     answer:
-      'The induction hardening rate per kg depends on component weight, required case depth, steel grade, geometry and order quantity. We price most work on a per-kg or per-piece basis and confirm an exact figure once we see your drawing. Call +91 7900000776 or send your details on WhatsApp for a free quote within 24 hours.',
+      'The induction hardening rate per kg depends on component weight, required case depth, steel grade, geometry and order quantity. We price most work on a per-kg or per-piece basis and confirm an exact figure once we see your drawing. Call +91 98158 22721 or WhatsApp +91 79000 00776 with your details for a free quote within 24 hours.',
   },
   {
     question: 'What is the minimum order quantity for induction hardening job work?',

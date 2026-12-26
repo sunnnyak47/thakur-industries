@@ -128,11 +128,11 @@ export default function ContactPage() {
         throw new Error(data.message || 'Submission failed');
       }
     } catch {
-      const errorMsg = 'Submission failed. Please call us directly at +91 7900000776 or try again.';
+      const errorMsg = 'Submission failed. Please call us directly at +91 98158 22721 or try again.';
       setSubmitError(errorMsg);
       toast({
         title: 'Submission Failed',
-        description: 'Please call us directly at +91 7900000776 or try again.',
+        description: 'Please call us directly at +91 98158 22721 or try again.',
         variant: 'destructive',
       });
     } finally {
@@ -181,8 +181,8 @@ export default function ContactPage() {
     },
     geo: {
       '@type': 'GeoCoordinates',
-      latitude: 30.871576,
-      longitude: 75.875935,
+      latitude: 30.86077018,
+      longitude: 75.86673827,
     },
     areaServed: ['Ludhiana', 'Jalandhar', 'Khanna', 'Mandi Gobindgarh', 'Patiala', 'Punjab', 'Haryana', 'Delhi NCR'],
     openingHoursSpecification: [
@@ -190,7 +190,7 @@ export default function ContactPage() {
         '@type': 'OpeningHoursSpecification',
         dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
         opens: '09:00',
-        closes: '18:30',
+        closes: '19:00',
       },
     ],
   };
@@ -471,14 +471,14 @@ export default function ContactPage() {
                 <div className="flex items-center gap-4">
                     <MessageSquare className="h-6 w-6 text-primary flex-shrink-0" />
                     <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="hover:text-primary">
-                        WhatsApp: +91 7900000776
+                        WhatsApp: +91 79000 00776
                     </a>
                 </div>
             </div>
              <div className="mt-8">
                 <h3 className="text-2xl font-bold">Business Hours</h3>
                  <div className="mt-4 space-y-2 text-muted-foreground">
-                    <p>Monday - Saturday: 9:00 AM – 6:30 PM</p>
+                    <p>Monday - Saturday: 9:00 AM – 7:00 PM</p>
                     <p>Sunday: Closed</p>
                  </div>
             </div>
@@ -574,7 +574,7 @@ export default function ContactPage() {
             <h3 className="text-3xl font-bold text-center mb-8">Our Location &amp; Service Area</h3>
              <div className="relative h-[400px] w-full overflow-hidden rounded-lg border animate-in fade-in duration-700">
                  <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3424.498305727938!2d75.875935!3d30.871576!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391a82605f8c6b75%3A0x2d81577c38724734!2sThakur%20Industries!5e0!3m2!1sen!2sin!4v1716800000000"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3424.498305727938!2d75.86673827!3d30.86077018!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391a82605f8c6b75%3A0x2d81577c38724734!2sThakur%20Industries!5e0!3m2!1sen!2sin!4v1716800000000"
                     width="100%"
                     height="100%"
                     style={{ border: 0 }}

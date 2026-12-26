@@ -81,7 +81,7 @@ const FAQ_ITEMS = [
   },
   {
     q: 'Why choose Thakur Industries over a local NCR heat-treatment shop?',
-    a: 'Three reasons Noida units cite: consistency (repeatable 58–62 HRC verified per batch), documentation (full OEM-grade test reports), and bulk capacity (25+ years of process scale). Even with freight from Ludhiana, the total landed cost and reject rate often beat smaller local shops on high-volume work.',
+    a: 'Three reasons Noida units cite: consistency (repeatable 58–62 HRC verified per batch), documentation (full OEM-grade test reports), and bulk capacity (20+ years of process scale). Even with freight from Ludhiana, the total landed cost and reject rate often beat smaller local shops on high-volume work.',
   },
   {
     q: 'What hardness and case depth can you achieve?',
@@ -124,12 +124,6 @@ export default function NoidaPage() {
       availability: 'https://schema.org/InStock',
       description: 'Induction hardening job work for Noida units, priced per kg or per piece. Request a custom quotation.',
       url: `${SITE_URL}/contact`,
-    },
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '4.8',
-      bestRating: '5',
-      reviewCount: '127',
     },
   };
 
@@ -423,7 +417,7 @@ export default function NoidaPage() {
               {[
                 { icon: Award, title: 'Consistency', desc: 'Repeatable 58–62 HRC verified on every batch — no surprises on the assembly line.' },
                 { icon: FileText, title: 'Documentation', desc: 'Full OEM-format Rockwell, case-depth and traceability reports for NCR incoming inspection.' },
-                { icon: Boxes, title: 'Bulk Capacity', desc: 'Multi-thousand-piece consignments handled with 25+ years of process scale.' },
+                { icon: Boxes, title: 'Bulk Capacity', desc: 'Multi-thousand-piece consignments handled with 20+ years of process scale.' },
                 { icon: Truck, title: 'Logistics Sorted', desc: 'Freight pickup and return built for the ~330 km Noida–Ludhiana corridor.' },
               ].map((item, i) => (
                 <motion.div key={i} variants={scaleUp} className="flex flex-col items-center text-center p-6 bg-secondary/30 rounded-2xl border border-border">

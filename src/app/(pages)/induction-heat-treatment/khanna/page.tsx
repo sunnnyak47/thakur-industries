@@ -129,12 +129,6 @@ export default function KhannaPage() {
       description: 'Induction hardening job work priced per kg or per piece. Request a custom quotation.',
       url: `${SITE_URL}/contact`,
     },
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '4.8',
-      bestRating: '5',
-      reviewCount: '127',
-    },
   };
 
   const faqSchema = {
@@ -190,7 +184,7 @@ export default function KhannaPage() {
             <div className="flex flex-wrap items-center justify-center gap-3">
               {[
                 { icon: Award, label: '58–62 HRC' },
-                { icon: ShieldCheck, label: 'ISO Process' },
+                { icon: ShieldCheck, label: 'ISO 9001 Certified' },
                 { icon: Truck, label: '~40 km · Same-Day Pickup' },
                 { icon: Star, label: '4.8★ · 127 Reviews' },
               ].map((badge) => (

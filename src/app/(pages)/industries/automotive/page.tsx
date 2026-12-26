@@ -26,7 +26,7 @@ import { CTASection } from '@/components/home/CTASection';
 
 const TITLE = 'Heat Treatment for Auto Parts in Ludhiana | Thakur Industries';
 const DESCRIPTION =
-  'Precision heat treatment for auto parts in Ludhiana — induction hardening of automotive gears, shafts, crankshafts, camshafts & axles to 55–62 HRC with Rockwell reports. Send your drawing for a free quote in 24 hours. Call +91 7900000776.';
+  'Precision heat treatment for auto parts in Ludhiana — induction hardening of automotive gears, shafts, crankshafts, camshafts & axles to 55–62 HRC with Rockwell reports. Send your drawing for a free quote in 24 hours. Call +91 98158 22721.';
 const PAGE_URL = `${SITE_URL}/industries/automotive`;
 const WHATSAPP_URL =
   'https://wa.me/917900000776?text=' +
@@ -151,12 +151,6 @@ export default function AutomotivePage() {
       availability: 'https://schema.org/InStock',
       description: 'Auto parts heat treatment job work priced per kg or per piece. Request a custom quotation.',
       url: `${SITE_URL}/contact`,
-    },
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '4.8',
-      bestRating: '5',
-      reviewCount: '127',
     },
   };
 

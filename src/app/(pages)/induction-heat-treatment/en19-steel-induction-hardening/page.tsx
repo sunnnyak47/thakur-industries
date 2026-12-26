@@ -126,12 +126,6 @@ export default function EN19SteelPage() {
       description: 'EN19 steel hardening job work priced per kg or per piece. Request a custom quotation.',
       url: `${SITE_URL}/contact`,
     },
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '4.8',
-      bestRating: '5',
-      reviewCount: '127',
-    },
   };
 
   const faqSchema = {

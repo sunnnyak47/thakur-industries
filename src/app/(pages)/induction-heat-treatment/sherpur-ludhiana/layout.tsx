@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 const TITLE = 'Induction Hardening in Sherpur, Ludhiana | Thakur';
 const DESCRIPTION =
-  'Induction hardening in Sherpur, Ludhiana — minutes from the auto-parts, cycle-parts & fastener units, enabling same-day pickup. Gear, shaft & case hardening with HRC reports. Call +91 7900000776.';
+  'Induction hardening in Sherpur, Ludhiana — minutes from the auto-parts, cycle-parts & fastener units, enabling same-day pickup. Gear, shaft & case hardening with HRC reports. Call +91 98158 22721.';
 const URL = 'https://thakurindustries.in/induction-heat-treatment/sherpur-ludhiana';
 
 export const metadata: Metadata = {

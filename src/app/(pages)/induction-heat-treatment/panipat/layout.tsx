@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 const TITLE = 'Induction Hardening in Panipat, Haryana | Thakur Industries';
 const DESCRIPTION =
-  'Induction hardening in Panipat for textile-machinery shafts, rollers, gears & forging tools — 50–62 HRC, hardness reports, 2–4 day turnaround. Send your drawing for a free quote.';
+  'Induction hardening in Panipat for textile-machinery shafts, rollers, gears & forging tools — 52–62 HRC, hardness reports, 2–4 day turnaround. Send your drawing for a free quote.';
 const URL = 'https://thakurindustries.in/induction-heat-treatment/panipat';
 
 export const metadata: Metadata = {

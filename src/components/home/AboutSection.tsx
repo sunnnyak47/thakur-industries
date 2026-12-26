@@ -58,7 +58,7 @@ function useCountUp(target: number, duration = 2000) {
 const stats = [
     {
       icon: Award,
-      text: '18+ Years of Experience',
+      text: '20+ Years of Experience',
       desc: 'Delivering excellence in heat treatment since 2005.',
       numericValue: 18,
       suffix: '+',

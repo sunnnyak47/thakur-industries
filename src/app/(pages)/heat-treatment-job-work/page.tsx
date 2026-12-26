@@ -114,7 +114,7 @@ export default function HeatTreatmentJobWorkPage() {
     serviceType: 'Induction Hardening & Heat Treatment',
     url: `${PAGE_URL}/`,
     description:
-      'Professional heat treatment job work and induction hardening services in Ludhiana for shafts, gears, axles and steel components — 50–62 HRC, controlled case depth, 2–4 day turnaround.',
+      'Professional heat treatment job work and induction hardening services in Ludhiana for shafts, gears, axles and steel components — 52–62 HRC, controlled case depth, 2–4 day turnaround.',
     provider: {
       '@type': 'LocalBusiness',
       name: SITE_NAME,
@@ -136,12 +136,6 @@ export default function HeatTreatmentJobWorkPage() {
       availability: 'https://schema.org/InStock',
       description: 'Heat treatment job work priced per kg or per piece. Request a custom quotation.',
       url: `${SITE_URL}/contact`,
-    },
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '4.8',
-      bestRating: '5',
-      reviewCount: '127',
     },
   };
 
@@ -218,8 +212,8 @@ export default function HeatTreatmentJobWorkPage() {
               variants={fadeInUp}
             >
               {[
-                { icon: Award, label: '50–62 HRC' },
-                { icon: ShieldCheck, label: 'ISO Process' },
+                { icon: Award, label: '52–62 HRC' },
+                { icon: ShieldCheck, label: 'ISO 9001 Certified' },
                 { icon: Clock, label: '2–4 Day Turnaround' },
                 { icon: Star, label: '4.8★ · 127 Reviews' },
               ].map((badge) => (
@@ -302,7 +296,7 @@ export default function HeatTreatmentJobWorkPage() {
                   <p>
                     Looking for dependable <strong>heat treatment job work in Ludhiana</strong>? At <strong>{SITE_NAME}</strong>,
                     our <strong>induction hardening</strong> job work involves controlled heating and cooling of steel components
-                    to improve hardness, wear resistance, and durability — raising surface hardness to 50–62 HRC while keeping the
+                    to improve hardness, wear resistance, and durability — raising surface hardness to 52–62 HRC while keeping the
                     core tough enough to absorb impact and vibration. We serve Ludhiana&apos;s automotive, tractor and engineering
                     OEM clusters with consistent, high-accuracy hardening for shafts, gears, axles, pinions and machine parts.
                   </p>
@@ -575,7 +569,7 @@ export default function HeatTreatmentJobWorkPage() {
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
               {[
-                { icon: Award, title: 'Consistent Hardness Control', desc: 'Repeatable 50–62 HRC with digital monitoring for uniform results, batch after batch.' },
+                { icon: Award, title: 'Consistent Hardness Control', desc: 'Repeatable 52–62 HRC with digital monitoring for uniform results, batch after batch.' },
                 { icon: Cpu, title: 'Modern Induction Equipment', desc: 'High-frequency precision technology for selective, low-distortion hardening.' },
                 { icon: ShieldCheck, title: 'Reliable Industrial Job Work', desc: 'Documented, traceable process trusted by top OEMs and local manufacturers.' },
                 { icon: Clock, title: 'Fast Turnaround Time', desc: '2–4 day standard delivery and efficient processes to keep your line running.' },

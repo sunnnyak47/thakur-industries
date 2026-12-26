@@ -136,7 +136,7 @@ export default function BlogPostPage() {
             
             <h2 className="text-3xl font-bold mt-12">Conclusion: The Future of Heat Treatment Is Induction-Based</h2>
             <p>The benefits of induction heat treatment go beyond hardness — it represents a shift toward precision, efficiency, and sustainability in manufacturing. Whether it’s for automotive, agricultural, or industrial applications, this process ensures components last longer, perform better, and deliver unmatched reliability.</p>
-            <p>At {SITE_NAME}, we continue to lead Punjab’s heat treatment industry with state-of-the-art induction systems, polymer quenching setups, and ISO-certified quality control.</p>
+            <p>At {SITE_NAME}, we continue to lead Punjab’s heat treatment industry with state-of-the-art induction systems, polymer quenching setups, and ISO 9001 certified quality control.</p>
 
             <div className="mt-12 not-prose rounded-lg bg-secondary p-8 text-center">
                 <h3 className="text-2xl font-bold">Looking for Induction Heat Treatment Job Work in Ludhiana, Punjab?</h3>

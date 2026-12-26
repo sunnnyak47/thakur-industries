@@ -130,7 +130,7 @@ const processComparisonData = [
   { parameter: 'Process Temperature', induction: '850–950°C', nitriding: '500–550°C' },
   { parameter: 'Case Depth', induction: '0.5–5 mm', nitriding: '0.1–0.7 mm' },
   { parameter: 'Distortion', induction: 'Low (localized heating + quench)', nitriding: 'Very low (no quench)' },
-  { parameter: 'Surface Hardness', induction: '50–62 HRC', nitriding: '55–70 HRC (thin layer)' },
+  { parameter: 'Surface Hardness', induction: '52–62 HRC', nitriding: '55–70 HRC (thin layer)' },
   { parameter: 'Materials', induction: 'Carbon & alloy steels (EN8, EN19, EN24, 4140)', nitriding: 'Nitriding steels (EN41B, Nitralloy, H13)' },
   { parameter: 'Processing Time', induction: 'Seconds to minutes', nitriding: '10–40 hours' },
   { parameter: 'Best For', induction: 'Gears, shafts, axles, crankshafts', nitriding: 'Dies, molds, spindles, valves' },
@@ -292,7 +292,7 @@ export default function BlogPostPage() {
           </h2>
           <p>
             This is where the two processes diverge most. Nitriding produces a slightly higher peak surface hardness
-            (55–70 HRC) but only in a paper-thin 0.1–0.7 mm layer. Induction hardening reaches 50–62 HRC across a much deeper
+            (55–70 HRC) but only in a paper-thin 0.1–0.7 mm layer. Induction hardening reaches 52–62 HRC across a much deeper
             0.5–5 mm case, which is what load-bearing components actually need to resist bending, torsion and contact fatigue.
           </p>
           <ul className="list-disc list-inside space-y-2 text-muted-foreground">

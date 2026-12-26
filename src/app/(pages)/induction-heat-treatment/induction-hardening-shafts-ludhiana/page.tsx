@@ -131,12 +131,6 @@ export default function ShaftHardeningSEOPage() {
       description: 'Shaft hardening job work priced per kg or per piece. Request a custom quotation.',
       url: `${SITE_URL}/contact`,
     },
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '4.8',
-      bestRating: '5',
-      reviewCount: '127',
-    },
   };
 
   const faqSchema = {
@@ -192,7 +186,7 @@ export default function ShaftHardeningSEOPage() {
             <div className="flex flex-wrap items-center justify-center gap-3">
               {[
                 { icon: Award, label: '52–60 HRC' },
-                { icon: ShieldCheck, label: 'ISO Process' },
+                { icon: ShieldCheck, label: 'ISO 9001 Certified' },
                 { icon: Clock, label: '2–4 Day Turnaround' },
                 { icon: Star, label: '4.8★ · 127 Reviews' },
               ].map((badge) => (

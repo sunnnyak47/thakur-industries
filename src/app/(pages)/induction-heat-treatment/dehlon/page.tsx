@@ -122,12 +122,6 @@ export default function DehlonPage() {
       description: 'Induction hardening job work for Dehlon priced per kg or per piece. Request a custom quotation.',
       url: `${SITE_URL}/contact`,
     },
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '4.8',
-      bestRating: '5',
-      reviewCount: '127',
-    },
   };
 
   const faqSchema = {

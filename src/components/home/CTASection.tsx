@@ -12,7 +12,7 @@ const aggregateRatingSchema = {
   '@type': 'LocalBusiness',
   name: 'Thakur Industries',
   url: 'https://thakurindustries.in',
-  telephone: '+91 7900000776',
+  telephone: '+91 98158 22721',
   address: {
     '@type': 'PostalAddress',
     streetAddress: '1486/5, Street Number 1, Harkrishan Nagar, Shimlapuri',
@@ -20,13 +20,6 @@ const aggregateRatingSchema = {
     addressRegion: 'Punjab',
     postalCode: '141003',
     addressCountry: 'IN',
-  },
-  aggregateRating: {
-    '@type': 'AggregateRating',
-    ratingValue: '4.8',
-    bestRating: '5',
-    worstRating: '1',
-    reviewCount: '127',
   },
 };
 

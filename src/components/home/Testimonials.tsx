@@ -55,13 +55,6 @@ export function Testimonials() {
             "postalCode": "141003",
             "addressCountry": "IN"
         },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "bestRating": "5",
-          "worstRating": "1",
-          "reviewCount": "127"
-        },
         "review": testimonialsData.map(t => ({
           "@type": "Review",
           "author": {"@type": "Person", "name": t.name },

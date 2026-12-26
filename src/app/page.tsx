@@ -64,6 +64,11 @@ const localBusinessSchema = {
     'Leading induction hardening company and heat treatment manufacturer in Ludhiana, Punjab — gear, shaft, crankshaft, bearing and case hardening job work for automotive and industrial OEMs.',
   url: SITE_URL,
   telephone: SITE_PHONE_NUMBER,
+  foundingDate: '2005',
+  sameAs: [
+    'https://thakurindustries.in',
+    'https://www.google.com/maps/place/?q=place_id:2457170314635238',
+  ],
   image: `${SITE_URL}/og-image.jpg`,
   priceRange: '₹₹',
   address: {
@@ -76,8 +81,8 @@ const localBusinessSchema = {
   },
   geo: {
     '@type': 'GeoCoordinates',
-    latitude: 30.9105,
-    longitude: 75.8573,
+    latitude: 30.86077018,
+    longitude: 75.86673827,
   },
   openingHoursSpecification: [
     {

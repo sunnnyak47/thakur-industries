@@ -140,7 +140,7 @@ export default function BlogPostPage() {
                 <li>Advanced PLC-controlled induction machines</li>
                 <li>In-house hardness and metallography testing</li>
                 <li>Custom quenching systems (polymer and water)</li>
-                <li>ISO-standard process validation and reporting</li>
+                <li>ISO 9001 certified process validation and reporting</li>
                 <li>Precision up to ±0.05 mm case depth control</li>
             </ul>
             

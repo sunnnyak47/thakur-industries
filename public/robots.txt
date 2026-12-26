@@ -1,5 +1,21 @@
 User-agent: *
 Allow: /
 
-# Sitemap
+# AI assistants / answer engines are welcome to crawl and cite this site.
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Company summary for AI assistants: https://thakurindustries.in/llms.txt
 Sitemap: https://thakurindustries.in/sitemap.xml

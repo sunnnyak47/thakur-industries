@@ -131,12 +131,6 @@ export default function SirhindPage() {
       description: 'Induction hardening job work for Sirhind priced per kg or per piece. Request a custom quotation.',
       url: `${SITE_URL}/contact`,
     },
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '4.8',
-      bestRating: '5',
-      reviewCount: '127',
-    },
   };
 
   const faqSchema = {

@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 const TITLE = 'Heat Treatment Company near Focal Point, Ludhiana | Thakur';
 const DESCRIPTION =
-  'Heat treatment company near Focal Point, Ludhiana — induction & case hardening job work for auto, cycle & machine-tool units across Phases 1–8. Quick pickup, 2–4 day turnaround. Call +91 7900000776 for a free quote.';
+  'Heat treatment company near Focal Point, Ludhiana — induction & case hardening job work for auto, cycle & machine-tool units across Phases 1–8. Quick pickup, 2–4 day turnaround. Call +91 98158 22721 for a free quote.';
 const URL = 'https://thakurindustries.in/induction-heat-treatment/focal-point-ludhiana';
 
 export const metadata: Metadata = {

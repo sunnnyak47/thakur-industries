@@ -179,7 +179,7 @@ export default function BlogPostPage() {
                 <li>Modern induction systems (10–200 kHz frequency range)</li>
                 <li>Polymer & water-based quenching tanks</li>
                 <li>In-house hardness and metallographic testing</li>
-                <li>ISO-compliant quality documentation</li>
+                <li>ISO 9001 certified quality documentation</li>
                 <li>Expertise in large-diameter and heavy components</li>
                 <li>Custom coil design for uniform case depth</li>
             </ul>

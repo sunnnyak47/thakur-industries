@@ -2,14 +2,15 @@
 // Pure static markup (no hooks). Clicks are tracked globally by ConversionTracker.
 import Link from 'next/link';
 import { Phone } from 'lucide-react';
-import { SITE_PHONE_NUMBER } from '@/lib/constants';
+import { SITE_PHONE_NUMBER, SITE_WHATSAPP_NUMBER } from '@/lib/constants';
 
 // Computed once at module load
 const phoneDigits = SITE_PHONE_NUMBER.replace(/\D/g, '');
+const whatsappDigits = SITE_WHATSAPP_NUMBER.replace(/\D/g, '');
 const waMessage = encodeURIComponent(
   'Hello, I need induction hardening / heat treatment job work. Please share details and rates.'
 );
-const whatsappUrl = `https://wa.me/${phoneDigits}?text=${waMessage}`;
+const whatsappUrl = `https://wa.me/${whatsappDigits}?text=${waMessage}`;
 const telUrl = `tel:+${phoneDigits}`;
 
 const pill =

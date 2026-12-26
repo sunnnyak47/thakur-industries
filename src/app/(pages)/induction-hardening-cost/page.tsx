@@ -20,7 +20,7 @@ import { JsonLd } from '@/components/shared/JsonLd';
 import { BreadcrumbJsonLd } from '@/components/shared/BreadcrumbJsonLd';
 import { ServiceFAQ } from '@/components/shared/ServiceFAQ';
 import { CTASection } from '@/components/home/CTASection';
-import { SITE_NAME, SITE_URL, SITE_PHONE_NUMBER } from '@/lib/constants';
+import { SITE_NAME, SITE_URL, SITE_PHONE_NUMBER, SITE_WHATSAPP_NUMBER } from '@/lib/constants';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 const PAGE_URL = `${SITE_URL}/induction-hardening-cost`;
@@ -62,7 +62,7 @@ export const metadata: Metadata = {
 };
 
 const WHATSAPP_URL =
-  `https://wa.me/${PHONE_TEL.replace(/\D/g, '')}?text=` +
+  `https://wa.me/${SITE_WHATSAPP_NUMBER.replace(/\D/g, '')}?text=` +
   encodeURIComponent(
     'Hello, please send me an induction hardening rate. Component: ___ Material: ___ Weight/Qty: ___ Required HRC & case depth: ___',
   );
@@ -212,12 +212,6 @@ export default function InductionHardeningCostPage() {
       description:
         'Induction hardening job work priced per kg or per piece, with bulk discounts and no rigid minimum order. Free quote within 24 hours.',
       url: `${SITE_URL}/contact`,
-    },
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '4.8',
-      bestRating: '5',
-      reviewCount: '127',
     },
   };
 

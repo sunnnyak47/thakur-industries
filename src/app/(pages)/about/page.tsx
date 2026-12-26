@@ -9,15 +9,14 @@ import { motion } from 'framer-motion';
 import { CTASection } from '@/components/home/CTASection';
 
 const timelineEvents = [
-  { year: '1998', event: `Founded Thakur Industries with a vision to provide top-tier heat treatment services in Ludhiana.` },
-  { year: '2005', event: 'Expanded facility and invested in our first advanced induction hardening machine.' },
+  { year: '2005', event: `Founded Thakur Industries in Ludhiana with a vision to provide top-tier heat treatment services, investing in advanced induction hardening machines.` },
   { year: '2012', event: 'Achieved ISO 9001 certification, underscoring our commitment to quality.' },
   { year: '2018', event: 'Introduced specialized high-frequency induction hardening for precision aerospace parts.' },
   { year: '2023', event: 'Upgraded to next-generation automated systems for enhanced efficiency and repeatability.' },
 ];
 
 const stats = [
-  { icon: Award, value: '25+', label: 'Years of Experience' },
+  { icon: Award, value: '20+', label: 'Years of Experience' },
   { icon: Users, value: '500+', label: 'Satisfied Clients' },
   { icon: Zap, value: '1M+', label: 'Parts Treated' },
   { icon: Factory, value: 'ISO 9001', label: 'Certified Quality' },

@@ -251,7 +251,7 @@ export default function BlogPostPage() {
             Punjab industry. A diamond cone indenter is pressed into the surface under a fixed load, and the depth of
             penetration is converted directly into a hardness number.
           </p>
-          <p><strong>Scales used:</strong> the C scale (HRC) for hardened steels, typically reading 50–62 HRC, and the B scale (HRB) for softer cores.</p>
+          <p><strong>Scales used:</strong> the C scale (HRC) for hardened steels, typically reading 52–62 HRC, and the B scale (HRB) for softer cores.</p>
           <p><strong>Why we use it:</strong> it is fast, repeatable and non-destructive, making it ideal for inspecting whole production batches. We take multiple readings across each part to confirm hardness uniformity rather than relying on a single spot.</p>
           <p>
             Steels such as EN19 and EN24 respond predictably here — see our

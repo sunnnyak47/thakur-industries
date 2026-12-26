@@ -12,12 +12,12 @@ import { CTASection } from '@/components/home/CTASection';
 const PAGE_URL = `${SITE_URL}/quality-certifications`;
 const WHATSAPP_URL =
   'https://wa.me/917900000776?text=' +
-  encodeURIComponent('Hello, I need ISO-certified heat treatment job work with HRC test reports. Please share details.');
+  encodeURIComponent('Hello, I need ISO 9001 certified heat treatment job work with HRC test reports. Please share details.');
 
 export const metadata: Metadata = {
   title: 'ISO-Certified Heat Treatment Company in Punjab | Thakur',
   description:
-    'ISO-certified heat treatment company in Punjab — induction hardening in Ludhiana with documented process control and traceable HRC test reports on every batch. Get a quote today.',
+    'ISO 9001 certified heat treatment company in Punjab — induction hardening in Ludhiana with documented process control and traceable HRC test reports on every batch. Get a quote today.',
   alternates: { canonical: '/quality-certifications' },
   keywords: [
     'ISO certified heat treatment company Punjab',
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'ISO-Certified Heat Treatment Company in Punjab | Thakur Industries',
     description:
-      'ISO-certified heat treatment in Ludhiana, Punjab. Documented process control, Rockwell HRC testing and traceable test reports on every batch.',
+      'ISO 9001 certified heat treatment in Ludhiana, Punjab. Documented process control, Rockwell HRC testing and traceable test reports on every batch.',
     url: PAGE_URL,
     type: 'website',
   },
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'ISO-Certified Heat Treatment Company in Punjab | Thakur Industries',
     description:
-      'ISO-certified induction hardening in Ludhiana, Punjab. Process control + traceable HRC test reports on every batch.',
+      'ISO 9001 certified induction hardening in Ludhiana, Punjab. Process control + traceable HRC test reports on every batch.',
   },
 };
 
@@ -88,7 +88,7 @@ const certifications = [
   {
     icon: Award,
     title: 'ISO 9001 Quality Management',
-    desc: 'Our quality management system follows ISO 9001 principles — standardised process documentation, equipment calibration schedules, and traceability for every job.',
+    desc: 'Our quality management system is ISO 9001 certified, with standardised process documentation, equipment calibration schedules, and traceability for every job.',
   },
   {
     icon: ShieldCheck,
@@ -121,8 +121,8 @@ const specs = [
 // FAQ — single source of truth for both the visible section and FAQPage schema.
 const FAQ_ITEMS = [
   {
-    question: 'Are you an ISO-certified heat treatment company in Punjab?',
-    answer: 'Yes. Thakur Industries operates an ISO 9001-aligned quality management system from Ludhiana, Punjab, with standardised process documentation, equipment calibration schedules, and full traceability for every induction hardening job. We supply to ISO-certified OEMs across Punjab.',
+    question: 'Are you an ISO 9001 certified heat treatment company in Punjab?',
+    answer: 'Yes. Thakur Industries operates an ISO 9001 certified quality management system from Ludhiana, Punjab, with standardised process documentation, equipment calibration schedules, and full traceability for every induction hardening job. We supply to ISO 9001 certified OEMs across Punjab.',
   },
   {
     question: 'What does ISO certification guarantee for my parts?',
@@ -201,7 +201,7 @@ export default function QualityCertificationsPage() {
     telephone: SITE_PHONE_NUMBER,
     image: `${SITE_URL}/images/images/7.png`,
     description:
-      'ISO-certified heat treatment company in Punjab. Thakur Industries provides induction hardening in Ludhiana with documented process control, Rockwell HRC testing and traceable test reports on every batch.',
+      'ISO 9001 certified heat treatment company in Punjab. Thakur Industries provides induction hardening in Ludhiana with documented process control, Rockwell HRC testing and traceable test reports on every batch.',
     address: {
       '@type': 'PostalAddress',
       streetAddress: '1486/5, Street Number 1, Harkrishan Nagar, Shimlapuri',
@@ -221,12 +221,6 @@ export default function QualityCertificationsPage() {
         description: 'Quality management certification for induction hardening and heat treatment services.',
       },
     ],
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '4.8',
-      bestRating: '5',
-      reviewCount: '127',
-    },
   };
 
   const serviceSchema = {
@@ -236,7 +230,7 @@ export default function QualityCertificationsPage() {
     serviceType: 'Certified Heat Treatment and Induction Hardening',
     url: PAGE_URL,
     description:
-      'ISO-certified heat treatment company in Punjab. Documented process control, calibrated Rockwell HRC testing and traceable hardness test reports on every batch — for OEM and export manufacturers in Ludhiana and across Punjab.',
+      'ISO 9001 certified heat treatment company in Punjab. Documented process control, calibrated Rockwell HRC testing and traceable hardness test reports on every batch — for OEM and export manufacturers in Ludhiana and across Punjab.',
     provider: {
       '@type': 'LocalBusiness',
       name: SITE_NAME,
@@ -254,12 +248,6 @@ export default function QualityCertificationsPage() {
     areaServed: {
       '@type': 'State',
       name: 'Punjab',
-    },
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '4.8',
-      bestRating: '5',
-      reviewCount: '127',
     },
   };
 
@@ -289,7 +277,7 @@ export default function QualityCertificationsPage() {
           <PageHeader
             title="ISO-Certified Heat Treatment Company in"
             highlightedWord="Punjab"
-            description={`${SITE_NAME} is an ISO-certified heat treatment company in Punjab. Every component is induction hardened under documented process control, then verified with calibrated Rockwell HRC testing — OEM and export-ready standards.`}
+            description={`${SITE_NAME} is an ISO 9001 certified heat treatment company in Punjab. Every component is induction hardened under documented process control, then verified with calibrated Rockwell HRC testing — OEM and export-ready standards.`}
             className="text-center"
           />
 
@@ -338,7 +326,7 @@ export default function QualityCertificationsPage() {
           {/* Answer-first intro — keyword in the first 100 words */}
           <section className="pb-12 border-b border-border text-center max-w-4xl mx-auto">
             <p className="text-lg md:text-xl text-muted-foreground leading-relaxed font-medium">
-              As an <strong>ISO-certified heat treatment company in Punjab</strong>, {SITE_NAME} guarantees a controlled,
+              As an <strong>ISO 9001 certified heat treatment company in Punjab</strong>, {SITE_NAME} guarantees a controlled,
               repeatable hardening process — locked induction parameters, real-time temperature monitoring and calibrated Rockwell
               testing. Every batch leaves our Ludhiana plant with a traceable HRC test report, giving OEM and export buyers the
               documented proof their incoming inspection demands.
@@ -349,7 +337,7 @@ export default function QualityCertificationsPage() {
           <div className="relative h-60 md:h-80 rounded-3xl overflow-hidden mt-12 mb-16 border border-primary/20 shadow-[0_0_40px_rgba(255,0,0,0.10)]">
             <Image
               src="/images/images/7.png"
-              alt="ISO-certified heat treatment and Rockwell HRC hardness testing at Thakur Industries, Ludhiana, Punjab"
+              alt="ISO 9001 certified heat treatment and Rockwell HRC hardness testing at Thakur Industries, Ludhiana, Punjab"
               fill
               sizes="100vw"
               className="object-cover"
@@ -517,7 +505,7 @@ export default function QualityCertificationsPage() {
               Certified <span className="text-primary">Services &amp; Materials</span>
             </h2>
             <p className="text-center text-muted-foreground font-medium max-w-3xl mx-auto mb-12">
-              Our ISO-aligned quality process covers every job we run. Explore the certified heat treatment services and qualified
+              Our ISO 9001 certified quality process covers every job we run. Explore the certified heat treatment services and qualified
               steel grades we harden:
             </p>
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 max-w-5xl mx-auto mb-6">

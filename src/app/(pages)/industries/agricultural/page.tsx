@@ -164,12 +164,6 @@ export default function AgriculturalPage() {
       description: 'Tractor and agricultural parts hardening job work priced per kg or per piece. Request a custom quotation.',
       url: `${SITE_URL}/contact`,
     },
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '4.8',
-      bestRating: '5',
-      reviewCount: '127',
-    },
   };
 
   // Note: the FAQPage JSON-LD is emitted by <ServiceFAQ> from the same FAQ_ITEMS,
@@ -284,7 +278,7 @@ export default function AgriculturalPage() {
                 Punjab is India’s largest tractor and agricultural equipment producing state. Ludhiana alone houses over 200 tractor parts manufacturers. These components face some of the harshest operating conditions — high torque, abrasive soils, continuous seasonal load.
               </p>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                Thakur Industries has specialized in agricultural component hardening for 25+ years — delivering PTO shafts, rotavator gears, axles, tines and blades that outlast untreated parts by 3–5 seasons.
+                Thakur Industries has specialized in agricultural component hardening for 20+ years — delivering PTO shafts, rotavator gears, axles, tines and blades that outlast untreated parts by 3–5 seasons.
               </p>
               <div className="grid grid-cols-2 gap-4">
                 {[

@@ -16,7 +16,7 @@ const faqs = [
   },
   {
     question: "Induction hardening job work Ludhiana mein kahan milega? (Where to get induction hardening job work in Ludhiana?)",
-    answer: "Thakur Industries, Shimlapuri, Ludhiana mein aapko Punjab ka best induction hardening job work milega. Hum gears, shafts, bearings aur crankshafts ke liye surface hardening karte hain. Call ya WhatsApp karein: +91 7900000776."
+    answer: "Thakur Industries, Shimlapuri, Ludhiana mein aapko Punjab ka best induction hardening job work milega. Hum gears, shafts, bearings aur crankshafts ke liye surface hardening karte hain. Call karein +91 98158 22721 par, ya WhatsApp karein +91 79000 00776 par."
   },
   {
     question: "What is the rate / cost of induction hardening job work in Punjab?",
@@ -32,7 +32,7 @@ const faqs = [
   },
   {
     question: "Gear aur shaft ka hardening kitne din mein ho jaata hai? (How long does gear and shaft hardening take?)",
-    answer: "Standard job work batches are typically completed within 2–4 working days depending on quantity and component complexity. Urgent orders are also accepted. Contact us on WhatsApp at +91 7900000776 for fastest response."
+    answer: "Standard job work batches are typically completed within 2–4 working days depending on quantity and component complexity. Urgent orders are also accepted. Contact us on WhatsApp at +91 79000 00776 for fastest response."
   },
   {
     question: "Do you provide on-site induction hardening for large components in Punjab?",
