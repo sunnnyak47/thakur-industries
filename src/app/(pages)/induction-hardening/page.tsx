@@ -13,6 +13,7 @@ import { Testimonials } from '@/components/home/Testimonials';
 import { CTASection } from '@/components/home/CTASection';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/induction-hardening' },
   title: 'Induction Hardening Services in Ludhiana & Punjab',
   description: 'Professional induction hardening for steel components including EN8, EN19, EN24, 4140, 4340 materials.',
 };

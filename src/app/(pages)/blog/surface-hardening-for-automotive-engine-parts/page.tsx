@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/surface-hardening-for-automotive-engine-parts' },
   title: 'Surface Hardening for Automotive Engine Parts',
   description: 'See how surface hardening strengthens automotive engine components for improved wear resistance and performance.',
 };

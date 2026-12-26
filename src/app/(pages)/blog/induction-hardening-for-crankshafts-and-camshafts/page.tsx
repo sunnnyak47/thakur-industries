@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/induction-hardening-for-crankshafts-and-camshafts' },
   title: 'Induction Hardening for Crankshafts in Automotive Engines',
   description: 'Understand how induction hardening enhances durability and torque performance of automotive crankshafts.',
 };

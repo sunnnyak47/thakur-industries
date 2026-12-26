@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/high-frequency-vs-medium-frequency-induction-hardening' },
   title: 'High-Frequency vs Medium-Frequency Induction Hardening Systems',
   description: 'Compare frequency systems and their influence on case depth, heating rate, and metallurgical structure.',
 };

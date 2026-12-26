@@ -10,6 +10,7 @@ import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/induction-hardening-for-automotive-parts' },
   title: 'Induction Hardening Job Work for Automotive Components in Ludhiana & Punjab',
   description: "We provide specialized induction hardening services for automotive gears, shafts, and crankshafts for Punjab's automotive industry.",
 };

@@ -23,9 +23,9 @@ import { BreadcrumbJsonLd } from '@/components/shared/BreadcrumbJsonLd';
 import { SITE_NAME, SITE_URL, SITE_PHONE_NUMBER } from '@/lib/constants';
 import { CTASection } from '@/components/home/CTASection';
 
-const TITLE = 'Induction Hardening Rate Per Kg & Quote in Ludhiana | Thakur Industries';
+const TITLE = 'Induction Hardening Rate Per Kg | Thakur Industries';
 const DESCRIPTION =
-  'Get the induction hardening rate per kg for gears, shafts & crankshafts in Ludhiana, Punjab. Transparent per-kg & per-piece job work pricing with bulk discounts — free quote within 24 hours. Call +91 7900000776.';
+  'Get induction hardening rate per kg for gears, shafts & crankshafts in Ludhiana, Punjab. Per-kg & per-piece job work pricing — free quote in 24 hours.';
 
 export const metadata: Metadata = {
   title: TITLE,

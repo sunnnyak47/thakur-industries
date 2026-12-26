@@ -13,6 +13,7 @@ import { Testimonials } from '@/components/home/Testimonials';
 import { CTASection } from '@/components/home/CTASection';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/component-hardening' },
   title: 'Component Hardening Services in Ludhiana, Punjab',
   description: 'Induction hardening job work for gears, shafts, pinions, and industrial parts in Ludhiana & Punjab.',
 };

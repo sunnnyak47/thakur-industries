@@ -20,3 +20,21 @@ export function fireConversion(sendTo: string): void {
   if (typeof gtag !== 'function') return;
   gtag('event', 'conversion', { send_to: sendTo });
 }
+
+/**
+ * Fire a GA4 event via the gtag already loaded in the root layout.
+ * No-ops safely if gtag isn't ready. Mark whatsapp_click / call_click /
+ * generate_lead as key events in GA4 Admin for them to count as conversions.
+ */
+export function fireGa4Event(
+  eventName: 'whatsapp_click' | 'call_click' | 'generate_lead',
+  params: Record<string, string> = {},
+): void {
+  if (typeof window === 'undefined') return;
+  const gtag = (window as unknown as { gtag?: (...args: unknown[]) => void }).gtag;
+  if (typeof gtag !== 'function') return;
+  gtag('event', eventName, {
+    page_path: window.location.pathname,
+    ...params,
+  });
+}

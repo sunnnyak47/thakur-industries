@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/tool-and-die-induction-hardening-processes-explained' },
   title: 'Tool and Die Induction Hardening Processes Explained',
   description: 'Explore the process and benefits of induction hardening for tools and dies used in precision manufacturing.',
 };

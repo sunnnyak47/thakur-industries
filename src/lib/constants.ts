@@ -29,7 +29,7 @@ export const NAV_LINKS = [
     ]
   },
   {
-    href: '/locations',
+    href: '#locations', // dropdown parent only — no /locations route exists
     label: 'Locations We Serve',
     subLinks: [
       { href: '/induction-heat-treatment/malerkotla', label: 'Malerkotla' },

@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/how-induction-hardening-increases-component-life' },
   title: 'How Induction Heat Treatment Extends Tool Life',
   description: 'Discover how proper heat treatment increases tool hardness, wear resistance, and lifespan.',
 };

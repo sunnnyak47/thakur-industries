@@ -13,6 +13,7 @@ import { Testimonials } from '@/components/home/Testimonials';
 import { CTASection } from '@/components/home/CTASection';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/shaft-hardening' },
   title: 'Shaft Hardening Services in Ludhiana, Punjab',
   description: 'Shaft, crankshaft, camshaft & drive shaft hardening job work in Ludhiana & Punjab industries.',
 };

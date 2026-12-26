@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/case-hardening-for-automotive-transmission-components' },
   title: 'Case Hardening for Automotive Transmission Components',
   description: 'Enhance transmission performance and reliability through case hardening of gears, shafts, and couplings.',
 };

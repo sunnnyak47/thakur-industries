@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/role-of-quenching-flow-rate-in-heat-treatment-quality' },
   title: 'Role of Quenching Flow Rate in Heat Treatment Quality',
   description: 'Understand how precise control of quenching flow rate influences surface hardness and distortion control.',
 };

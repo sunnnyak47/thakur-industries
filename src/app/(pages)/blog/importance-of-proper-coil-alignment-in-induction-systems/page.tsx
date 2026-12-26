@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/importance-of-proper-coil-alignment-in-induction-systems' },
   title: 'Importance of Proper Coil Alignment in Induction Systems',
   description: 'Discover how correct coil alignment ensures uniform heating, prevents overheating, and maintains quality control.',
 };

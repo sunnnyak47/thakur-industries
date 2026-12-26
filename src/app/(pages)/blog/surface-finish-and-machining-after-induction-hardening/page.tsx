@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/surface-finish-and-machining-after-induction-hardening' },
   title: 'Improving Surface Finish After Induction Hardening',
   description: 'Learn post-hardening machining and grinding techniques that ensure precise surface finishes.',
 };

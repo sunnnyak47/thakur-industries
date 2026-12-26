@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/common-materials-used-in-induction-hardening' },
   title: 'Common Steels Used for Induction Hardening',
   description: 'A guide to materials that respond best to induction hardening and their ideal applications.',
 };

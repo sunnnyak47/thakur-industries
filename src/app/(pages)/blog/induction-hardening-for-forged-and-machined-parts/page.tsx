@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/induction-hardening-for-forged-and-machined-parts' },
   title: 'Induction Hardening for Forged Shafts and Spindles',
   description: 'Boost the fatigue resistance of forged shafts and spindles with localized induction hardening.',
 };

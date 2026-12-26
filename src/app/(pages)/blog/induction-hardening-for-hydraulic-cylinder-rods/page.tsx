@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/induction-hardening-for-hydraulic-cylinder-rods' },
   title: 'Induction Hardening for Hydraulic Cylinder Rods',
   description: 'Explore induction hardening methods used to enhance wear resistance in hydraulic and pneumatic rods.',
 };

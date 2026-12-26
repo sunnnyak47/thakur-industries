@@ -13,6 +13,7 @@ import { Testimonials } from '@/components/home/Testimonials';
 import { CTASection } from '@/components/home/CTASection';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/material-heat-treatment' },
   title: 'Material Wise Heat Treatment in Ludhiana, Punjab',
   description: 'Specialized induction hardening & heat treatment for EN8, EN19, EN24, 4140 & 4340 steel materials.',
 };

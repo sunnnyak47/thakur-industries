@@ -12,6 +12,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { CTASection } from '@/components/home/CTASection';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/heat-treating-steel' },
   title: 'Heat Treating Steel – Induction & Case Hardening Services',
   description: 'Professional steel heat treating services for carbon and alloy steel components.',
 };

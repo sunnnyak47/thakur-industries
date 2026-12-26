@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/power-density-in-induction-hardening' },
   title: 'Understanding Power Density in Induction Hardening',
   description: 'Learn how adjusting power density controls heating efficiency and surface hardness depth.',
 };

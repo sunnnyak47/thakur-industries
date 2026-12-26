@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/surface-hardening-for-heavy-machinery-shafts' },
   title: 'Surface Hardening for Heavy Machinery Shafts',
   description: 'Improve load-bearing capacity and wear resistance of heavy-duty shafts using induction hardening.',
 };

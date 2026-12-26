@@ -4,6 +4,7 @@ import PageHeader from '@/components/shared/PageHeader';
 import { SITE_NAME, SITE_ADDRESS } from '@/lib/constants';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/privacy-policy' },
   title: `Privacy Policy | ${SITE_NAME}`,
   description: `Privacy policy for ${SITE_NAME}. Learn how we collect, use, and protect your data for our heat treatment services.`,
 };

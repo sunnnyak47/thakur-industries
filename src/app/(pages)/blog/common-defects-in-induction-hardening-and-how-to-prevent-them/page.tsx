@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/common-defects-in-induction-hardening-and-how-to-prevent-them' },
   title: 'Common Challenges in Induction Heat Treatment and How to Overcome Them',
   description: 'Identify and solve common induction heat treatment issues such as distortion, cracking, and uneven hardness.',
 };

@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/energy-efficient-induction-heating-india' },
   title: 'Energy-Efficient Induction Hardening for Punjab Industries',
   description: 'Learn how induction heating saves energy and supports sustainable manufacturing.',
 };

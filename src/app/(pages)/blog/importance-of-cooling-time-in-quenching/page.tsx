@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/importance-of-cooling-time-in-quenching' },
   title: 'Importance of Cooling Time in Quenching',
   description: 'Discover how quenching delay and cooling time affect final hardness and structural integrity.',
 };

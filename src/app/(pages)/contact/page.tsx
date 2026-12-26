@@ -35,7 +35,7 @@ import {
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import Link from 'next/link';
-import { ADS_CONVERSIONS, fireConversion } from '@/lib/conversions';
+import { ADS_CONVERSIONS, fireConversion, fireGa4Event } from '@/lib/conversions';
 
 const PHONE_TEL = SITE_PHONE_NUMBER.replace(/[^\d+]/g, '');
 const WHATSAPP_URL =
@@ -123,6 +123,7 @@ export default function ContactPage() {
         form.reset();
         setIsSuccess(true);
         fireConversion(ADS_CONVERSIONS.leadForm);
+        fireGa4Event('generate_lead', { form_name: 'contact_enquiry' });
       } else {
         throw new Error(data.message || 'Submission failed');
       }

@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/advantages-of-water-based-cooling-in-heat-treatment' },
   title: 'Advantages of Water-Based Cooling in Heat Treatment',
   description: 'See how water-based cooling improves energy efficiency and reduces environmental impact in induction hardening.',
 };

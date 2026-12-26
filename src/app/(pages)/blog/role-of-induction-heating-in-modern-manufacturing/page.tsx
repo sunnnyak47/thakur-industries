@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/role-of-induction-heating-in-modern-manufacturing' },
   title: 'Role of Induction Heating in Modern Manufacturing',
   description: 'Explore how induction heating revolutionizes modern manufacturing with precise, clean, and efficient heating.',
 };

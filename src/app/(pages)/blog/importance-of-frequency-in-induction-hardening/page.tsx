@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/importance-of-frequency-in-induction-hardening' },
   title: 'Choosing the Right Frequency for Induction Hardening Applications',
   description: 'Learn how frequency impacts heat penetration, case depth, and hardness during the induction hardening process.',
 };

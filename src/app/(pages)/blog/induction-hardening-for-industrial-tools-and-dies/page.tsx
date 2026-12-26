@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/induction-hardening-for-industrial-tools-and-dies' },
   title: 'Induction Hardening for Industrial Tools & Dies',
   description: 'Enhance the lifespan and performance of dies and industrial tools through precision induction hardening.',
 };

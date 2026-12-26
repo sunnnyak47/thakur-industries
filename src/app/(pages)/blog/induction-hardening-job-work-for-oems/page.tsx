@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/induction-hardening-job-work-for-oems' },
   title: 'Precision Induction Hardening Services for OEMs',
   description: 'Delivering OEM-standard induction hardening services with tight tolerance and high-quality assurance across Punjab.',
 };

@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/common-misconceptions-about-induction-hardening' },
   title: 'Common Misconceptions About Induction Hardening',
   description: 'Debunk myths about induction hardening and learn why it\'s the most effective surface hardening method available.',
 };

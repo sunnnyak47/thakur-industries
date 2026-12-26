@@ -14,6 +14,7 @@ import { Testimonials } from '@/components/home/Testimonials';
 import { CTASection } from '@/components/home/CTASection';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/case-hardening' },
   title: 'Case Hardening Services in Ludhiana, Punjab',
   description: 'Precision case hardening job work for steel components across Ludhiana & Punjab.',
 };

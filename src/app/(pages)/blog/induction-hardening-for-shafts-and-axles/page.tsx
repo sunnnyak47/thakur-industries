@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/induction-hardening-for-shafts-and-axles' },
   title: 'Induction Hardening for Shafts & Axles in Ludhiana, Punjab',
   description: 'Learn how induction hardening improves the strength and fatigue life of shafts and axles in Punjab’s industries.',
 };

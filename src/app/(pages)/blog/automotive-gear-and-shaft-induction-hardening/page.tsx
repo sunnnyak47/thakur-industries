@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/automotive-gear-and-shaft-induction-hardening' },
   title: 'Automotive Gear and Shaft Induction Hardening',
   description: 'Understand how induction hardening improves fatigue life and reduces wear in automotive gears and shafts.',
 };

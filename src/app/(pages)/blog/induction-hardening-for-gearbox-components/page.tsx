@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/induction-hardening-for-gearbox-components' },
   title: 'Induction Hardening for Gearbox Components',
   description: 'Discover how induction heat treatment improves the durability and performance of gearbox parts.',
 };

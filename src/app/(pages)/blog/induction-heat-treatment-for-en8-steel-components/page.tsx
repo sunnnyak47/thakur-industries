@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/induction-heat-treatment-for-en8-steel-components' },
   title: 'Induction Heat Treatment for EN8 Steel Components',
   description: 'Find out how EN8 steel benefits from controlled induction heat treatment for superior strength and hardness.',
 };

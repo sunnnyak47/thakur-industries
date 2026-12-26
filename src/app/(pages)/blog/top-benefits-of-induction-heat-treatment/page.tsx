@@ -10,6 +10,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/top-benefits-of-induction-heat-treatment' },
   title: 'Top Benefits of Induction Heat Treatment for Industrial Components',
   description: 'Discover how induction heat treatment improves component strength, precision, and durability in Ludhiana and Punjab industries.',
 };

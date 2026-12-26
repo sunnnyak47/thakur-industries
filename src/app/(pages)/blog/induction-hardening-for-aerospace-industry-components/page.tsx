@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/induction-hardening-for-aerospace-industry-components' },
   title: 'Induction Hardening for Aerospace Industry Components',
   description: 'Understand how induction hardening ensures fatigue strength and dimensional control in aerospace parts.',
 };

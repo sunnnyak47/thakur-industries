@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/induction-hardening-job-work-for-export-units' },
   title: 'Induction Hardening Job Work for Export Units',
   description: 'Providing precise induction heat treatment solutions tailored for export and OEM-grade industrial components.',
 };

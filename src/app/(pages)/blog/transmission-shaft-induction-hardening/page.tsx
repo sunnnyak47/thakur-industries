@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/transmission-shaft-induction-hardening' },
   title: 'Transmission Shaft Induction Hardening Services in Punjab',
   description: 'Learn how induction hardening increases the strength and fatigue resistance of transmission shafts.',
 };

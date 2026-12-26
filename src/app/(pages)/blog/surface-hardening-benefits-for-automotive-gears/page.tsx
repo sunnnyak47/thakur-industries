@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/surface-hardening-benefits-for-automotive-gears' },
   title: 'Surface Hardening Benefits for Automotive Gears',
   description: 'Learn how surface hardening boosts gear life and performance in Punjab’s automotive industry.',
 };

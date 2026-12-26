@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/induction-hardening-for-en24-and-4340-alloy-steels' },
   title: 'Induction Hardening for EN24 & 4340 Alloy Steels',
   description: 'Learn how EN24 and 4340 alloy steels respond to induction heat treatment and offer superior hardness.',
 };

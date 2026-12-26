@@ -11,6 +11,7 @@ import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/materials-suitable-for-induction-hardening' },
   title: 'Top Materials Suitable for Induction Hardening - EN8, EN19, 4140, and More',
   description: 'Find out which steel materials give the best results under induction hardening for industrial components in Punjab.',
 };

@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/how-induction-heating-works-in-metal-hardening' },
   title: 'How Induction Heating Works in Metal Hardening',
   description: 'A detailed explanation of electromagnetic heating used in industrial hardening processes.',
 };

@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/induction-heating-safety-standards' },
   title: 'Induction Heating Safety Standards for Industries',
   description: 'Learn essential safety standards and best practices for operating induction heat treatment equipment.',
 };

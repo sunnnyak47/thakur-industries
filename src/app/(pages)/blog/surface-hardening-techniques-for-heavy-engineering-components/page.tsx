@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/surface-hardening-techniques-for-heavy-engineering-components' },
   title: 'Surface Hardening Techniques for Heavy Engineering Components',
   description: 'Learn about surface hardening processes that provide heavy engineering components with wear-resistant strength.',
 };

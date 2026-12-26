@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/heat-treatment-for-heavy-duty-shafts-and-rollers' },
   title: 'Heat Treatment for Heavy-Duty Shafts and Rollers',
   description: 'Learn how heat treatment improves durability and surface strength of heavy-duty shafts and rollers in Ludhiana industries.',
 };

@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/induction-hardening-for-rolling-mill-components' },
   title: 'Induction Hardening for Rolling Mill Components',
   description: 'Enhance durability and surface wear resistance of rolling mill rolls using precision induction hardening.',
 };

@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/advanced-induction-hardening-for-precision-components' },
   title: 'Advanced Induction Hardening for Precision Components',
   description: 'Discover how advanced induction hardening enhances precision component reliability and performance in Punjab industries.',
 };

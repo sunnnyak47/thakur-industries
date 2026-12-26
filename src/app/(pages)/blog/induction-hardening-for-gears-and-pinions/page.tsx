@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/induction-hardening-for-gears-and-pinions' },
   title: 'Gear & Pinion Induction Hardening Services in Punjab',
   description: 'Explore gear and pinion hardening processes that enhance wear resistance for automotive and farm machinery parts.',
 };

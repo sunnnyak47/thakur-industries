@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect } from 'react';
-import { ADS_CONVERSIONS, fireConversion } from '@/lib/conversions';
+import { ADS_CONVERSIONS, fireConversion, fireGa4Event } from '@/lib/conversions';
 
 /**
  * Mounts a single document-level click listener that fires the Google Ads
@@ -17,8 +17,10 @@ export function ConversionTracker() {
       const href = anchor.getAttribute('href') || '';
       if (href.includes('wa.me') || href.includes('api.whatsapp.com')) {
         fireConversion(ADS_CONVERSIONS.whatsapp);
+        fireGa4Event('whatsapp_click', { link_url: href });
       } else if (href.startsWith('tel:')) {
         fireConversion(ADS_CONVERSIONS.call);
+        fireGa4Event('call_click', { link_url: href });
       }
     };
     document.addEventListener('click', onClick, { capture: true });

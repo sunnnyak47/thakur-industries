@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/induction-hardening-for-heavy-duty-rollers' },
   title: 'Induction Hardening for Heavy-Duty Rollers in Punjab',
   description: 'Learn about induction hardening techniques for large rollers used in machinery and manufacturing.',
 };

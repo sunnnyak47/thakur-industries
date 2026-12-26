@@ -3,8 +3,9 @@ import { SITE_URL, NAV_LINKS, SERVICES } from '@/lib/constants';
 // Revalidate once per day — sitemap content is static between deployments
 export const revalidate = 86400;
 
-// Build date used as lastmod — reflects when the site was last deployed
-const BUILD_DATE = new Date().toISOString().split('T')[0];
+// Static lastmod — update this date when site content changes materially.
+// (Previously build date, which made every URL look freshly changed daily.)
+const LAST_MODIFIED = '2026-12-25';
 
 const blogPosts = [
     'difference-between-hardening-and-tempering',
@@ -17,6 +18,7 @@ const blogPosts = [
     'materials-suitable-for-induction-hardening',
     'induction-hardening-for-automotive-parts',
     'role-of-quenching-in-induction-hardening',
+    'how-induction-hardening-increases-component-life',
     'surface-vs-through-hardening',
     'heat-treatment-for-en-series-steels',
     'how-induction-heat-treatment-extends-tool-life',
@@ -89,7 +91,7 @@ export async function GET() {
   const navLinks = NAV_LINKS.map(link => {
     if (link.subLinks) {
       const mainLinks = link.subLinks.map(sl => sl.href).filter(href => !href.includes('#'));
-      return [link.href, ...mainLinks];
+      return [link.href, ...mainLinks].filter(href => !href.includes('#'));
     }
     return link.href;
   }).flat();
@@ -149,7 +151,7 @@ export async function GET() {
     '/induction-heat-treatment/focal-point-ludhiana',
     '/induction-heat-treatment/sherpur-ludhiana',
   ];
-  const allPaths = [...new Set([...navLinks, ...servicePaths, ...blogPaths, ...tier2Pages, '/about', '/blog', '/quenching-process', '/material-heat-treatment', '/component-hardening', '/gear-hardening', '/shaft-hardening', '/metal-heat-treatment', '/heat-treating-steel', '/heat-treatment-job-work', '/induction-hardening-cost', '/oem-induction-hardening'])];
+  const allPaths = [...new Set([...navLinks, ...servicePaths, ...blogPaths, ...tier2Pages, ...corePaths, ...servicePagesHighPriority, ...locationPaths, '/about', '/blog', '/quenching-process', '/material-heat-treatment', '/component-hardening', '/gear-hardening', '/shaft-hardening', '/metal-heat-treatment', '/heat-treating-steel', '/heat-treatment-job-work', '/induction-hardening-cost', '/oem-induction-hardening', '/case-hardening', '/privacy-policy', '/induction-heat-treatment/bearings', '/induction-heat-treatment/crankshafts', '/induction-heat-treatment/gears', '/induction-heat-treatment/shafts'])];
 
   const tier2HighValue = ['/get-quote', '/our-work', '/quality-certifications', '/industries/automotive', '/industries/agricultural'];
   const tier2Location = ['/induction-heat-treatment/focal-point-ludhiana', '/induction-heat-treatment/sherpur-ludhiana'];
@@ -178,7 +180,7 @@ export async function GET() {
     return `
     <url>
       <loc>${SITE_URL}${path}</loc>
-      <lastmod>${BUILD_DATE}</lastmod>
+      <lastmod>${LAST_MODIFIED}</lastmod>
       <changefreq>${getChangeFreq(path)}</changefreq>
       <priority>${getPriority(path)}</priority>
     </url>

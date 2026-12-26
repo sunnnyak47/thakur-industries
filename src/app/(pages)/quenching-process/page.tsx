@@ -13,6 +13,7 @@ import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@
 import { CTASection } from '@/components/home/CTASection';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/quenching-process' },
   title: 'Polymer & Water Quenching Services in Ludhiana, Punjab',
   description: 'Controlled polymer & water quenching for induction heat treatment and surface hardening processes.',
 };

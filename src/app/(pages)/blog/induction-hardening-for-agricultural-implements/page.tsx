@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/induction-hardening-for-agricultural-implements' },
   title: 'Induction Hardening for Agricultural Equipment Parts',
   description: 'Increase the strength and life of agricultural machinery parts like spindles, axles, and blades using induction hardening.',
 };

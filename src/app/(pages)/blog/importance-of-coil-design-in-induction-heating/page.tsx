@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/importance-of-coil-design-in-induction-heating' },
   title: 'Importance of Coil Design in Induction Heating',
   description: 'Explore how coil geometry affects heat distribution and hardness uniformity in induction systems.',
 };

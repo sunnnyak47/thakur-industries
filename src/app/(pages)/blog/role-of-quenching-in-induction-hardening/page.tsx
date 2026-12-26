@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/role-of-quenching-in-induction-hardening' },
   title: 'Understanding the Role of Polymer & Water Quenching in Induction Hardening',
   description: 'Explore how polymer and water quenching affect the hardness, cooling rate, and structure of heat-treated metals.',
 };

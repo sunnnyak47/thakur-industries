@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/induction-hardening-for-automotive-axles' },
   title: 'Induction Hardening for Automotive Axles in Punjab',
   description: 'Find out how induction hardening improves wear resistance and load capacity in automotive axles.',
 };

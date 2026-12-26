@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/role-of-process-automation-in-induction-heat-treatment' },
   title: 'PLC Automation in Induction Hardening Systems',
   description: 'Learn how PLC-based control systems ensure consistent, automated, and repeatable induction hardening processes.',
 };

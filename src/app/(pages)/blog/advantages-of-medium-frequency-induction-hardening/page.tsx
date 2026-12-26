@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/advantages-of-medium-frequency-induction-hardening' },
   title: 'Advantages of Medium Frequency Induction Hardening',
   description: 'Discover why medium frequency induction hardening is ideal for shafts, gears, and heavy components in Punjab.',
 };

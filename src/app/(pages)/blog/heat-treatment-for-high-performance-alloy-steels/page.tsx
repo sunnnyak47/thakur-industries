@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/heat-treatment-for-high-performance-alloy-steels' },
   title: 'Heat Treatment for High-Performance Alloy Steels',
   description: 'Discover the heat treatment process that strengthens EN and alloy steels for industrial machinery and automotive parts.',
 };

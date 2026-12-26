@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/induction-hardening-for-tool-steel-components' },
   title: 'Tool Steel Induction Hardening Services in Ludhiana',
   description: 'Learn how induction hardening enhances D2, H13, and M2 tool steels for superior strength and durability.',
 };

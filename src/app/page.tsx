@@ -17,7 +17,7 @@ import { SITE_NAME, SITE_URL, SITE_PHONE_NUMBER } from '@/lib/constants';
 
 const TITLE = 'Induction Hardening Company in Ludhiana | Thakur Industries';
 const DESCRIPTION =
-  'Thakur Industries — among the best induction hardening manufacturers in Ludhiana for gears, shafts, crankshafts & case hardening. Serving Punjab & North India. Call for a free quote.';
+  'Induction hardening job work in Ludhiana for gears, shafts & crankshafts. Case hardening for Punjab industries — send your drawing for a free quote.';
 
 export const metadata: Metadata = {
   title: TITLE,

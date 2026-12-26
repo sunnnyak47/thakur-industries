@@ -13,6 +13,7 @@ import { Testimonials } from '@/components/home/Testimonials';
 import { CTASection } from '@/components/home/CTASection';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/metal-heat-treatment' },
   title: 'Metal Heat Treatment Services in Ludhiana, Punjab | Thakur Industries',
   description: 'Professional metal heat treatment services in Ludhiana and Punjab. Induction hardening, case hardening, and steel heat treatment job work.',
 };

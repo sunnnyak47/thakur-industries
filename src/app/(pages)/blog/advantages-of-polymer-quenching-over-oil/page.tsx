@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/advantages-of-polymer-quenching-over-oil' },
   title: 'Advantages of Polymer Quenching Over Oil Cooling',
   description: 'See how polymer quenching provides better control, safety, and environmental benefits over traditional oil cooling.',
 };

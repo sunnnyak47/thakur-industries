@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/temperature-monitoring-systems-in-induction-hardening' },
   title: 'Temperature Monitoring in Induction Hardening',
   description: 'Explore how advanced temperature monitoring systems improve accuracy and control in induction hardening operations.',
 };

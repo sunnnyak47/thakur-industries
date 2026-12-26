@@ -11,6 +11,7 @@ import { SITE_NAME } from '@/lib/constants';
 import { BlogRelatedLinks } from '@/components/shared/BlogRelatedLinks';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog/induction-heat-treatment-for-4140-and-4150-steel-grades' },
   title: 'Induction Heat Treatment for 4140 & 4150 Steel Grades',
   description: 'Detailed guide to hardening processes and ideal temperatures for 4140 and 4150 alloy steels.',
 };
