@@ -26,9 +26,9 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 const PAGE_URL = `${SITE_URL}/induction-hardening-cost`;
 const PHONE_TEL = SITE_PHONE_NUMBER.replace(/\s/g, '');
 
-const TITLE = 'Induction Hardening Cost Calculation & Rates | Thakur';
+const TITLE = 'Induction Hardening Cost Per Kg in Ludhiana | Thakur';
 const DESCRIPTION =
-  'Induction hardening cost calculation explained — how per-kg & per-piece job work rates in Ludhiana, Punjab are set, MOQ & 2–4 day turnaround. Get your exact quote in 24 hours.';
+  'How induction hardening cost per kg & per piece is calculated in Ludhiana — weight, case depth, steel grade & quantity. No rigid MOQ, 2–4 day turnaround.';
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     'induction hardening pricing Ludhiana',
   ],
   openGraph: {
-    title: 'Induction Hardening Cost Calculation & Job Work Rates | Thakur Industries',
+    title: 'Induction Hardening Cost Per Kg in Ludhiana | Thakur Industries',
     description:
       'Understand how induction hardening cost is calculated — per-kg vs per-piece rates, MOQ and turnaround for job work in Ludhiana, Punjab. Free quote in 24 hours.',
     url: PAGE_URL,
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Induction Hardening Cost Calculation & Rates | Thakur Industries',
+    title: 'Induction Hardening Cost Per Kg | Thakur Industries',
     description:
       'How induction hardening cost is calculated — per-kg & per-piece job work rates, MOQ and turnaround in Ludhiana, Punjab. Free quote in 24 hours.',
   },
@@ -173,6 +173,11 @@ const COST_FAQ = [
       'Yes. We offer reduced per-kg and per-piece rates for bulk batches, regular production runs, OEM suppliers and export units. Long-term partners also receive priority scheduling and preferential pricing.',
   },
   {
+    question: 'How do I get an exact induction hardening rate for my component?',
+    answer:
+      'Send your component drawing, material grade, weight or quantity, and required HRC and case depth on WhatsApp (79000 00776) or through our get-quote page. We reply with an exact per-kg or per-piece rate within 24 hours on working days — no advance needed for a quotation.',
+  },
+  {
     question: 'Why are induction hardening job work rates in Ludhiana competitive?',
     answer:
       'Ludhiana and the wider Punjab industrial belt have a dense cluster of heat-treatment capacity, skilled labour and high throughput. This scale keeps per-kg and per-piece job work rates highly competitive compared with isolated facilities, without compromising on quality or test reports.',
@@ -238,13 +243,22 @@ export default function InductionHardeningCostPage() {
           <header className="pt-8 pb-6 text-center max-w-4xl mx-auto">
             <p className="section-label">// PRICING PILLAR //</p>
             <h1 className="text-4xl md:text-6xl font-black uppercase italic tracking-tighter leading-none mb-6">
-              Induction Hardening <span className="text-primary">Cost Calculation</span>
+              Induction Hardening Cost <span className="text-primary">Per Kg &amp; Per Piece</span>
             </h1>
             <p className="text-lg md:text-xl text-muted-foreground font-medium leading-relaxed">
-              <strong>Induction hardening cost calculation</strong> is driven by your part, not a flat price list:
+              <strong>Induction hardening cost in Ludhiana</strong> is driven by your part, not a flat price list:
               work is quoted <strong>per kilogram</strong> (heavy shafts and axles) or <strong>per piece</strong>
               {' '}(gears, pinions and small parts). The rate scales with component weight, required case depth, steel
               grade, geometry, quantity and setup — so you only pay for the energy and cycle time your job needs.
+              This page explains how the rate is built; when you are ready,{' '}
+              <Link href="/get-quote" className="text-primary hover:underline font-bold">
+                send your drawing for an exact quote
+              </Link>{' '}
+              or see our{' '}
+              <Link href="/heat-treatment-job-work" className="text-primary hover:underline font-bold">
+                heat treatment job work
+              </Link>{' '}
+              process.
             </p>
           </header>
 

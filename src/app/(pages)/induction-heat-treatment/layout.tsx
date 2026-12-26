@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 
-const TITLE = 'Induction Hardening in Ludhiana | Thakur Industries';
+const TITLE = 'Induction Hardening & Heat Treatment in Ludhiana | Thakur';
 const DESCRIPTION =
-  'Induction hardening services in Ludhiana, Punjab — 52–62 HRC for gears, shafts, crankshafts & bearings. Send your drawing for a free quote.';
+  'Heat treatment in Ludhiana: induction hardening job work for gears, shafts, crankshafts & bearings, 52–62 HRC. ISO 9001 certified — free quote in 24 hours.';
 const URL = 'https://thakurindustries.in/induction-heat-treatment';
 
 export const metadata: Metadata = {

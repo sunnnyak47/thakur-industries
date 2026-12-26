@@ -78,7 +78,7 @@ const FAQ_ITEMS = [
   },
   {
     q: 'What hardness can be achieved through induction hardening?',
-    a: 'Depending on the steel grade, we typically achieve surface hardness between 50 to 62 HRC while maintaining a ductile core. EN24 and 4340 components reach the upper end of this range.',
+    a: 'Depending on the steel grade, we typically achieve surface hardness between 52 to 62 HRC while maintaining a ductile core. EN24 and 4340 components reach the upper end of this range.',
   },
   {
     q: 'Which materials are suitable for heat treatment?',
@@ -95,6 +95,10 @@ const FAQ_ITEMS = [
   {
     q: 'Is heat treatment required before machining?',
     a: 'Generally, components are pre-machined to near-final dimensions, then heat-treated, followed by final grinding or finishing if required. We advise on the best process sequence for each component.',
+  },
+  {
+    q: 'How do I send my drawing for a job work quote?',
+    a: 'WhatsApp your component drawing, material grade, required hardness (HRC) and case depth, and quantity to 79000 00776 — or use our get-quote page. We reply with an exact per-kg or per-piece quotation within 24 hours on working days.',
   },
   {
     q: 'How long does heat treatment take?',
@@ -199,7 +203,7 @@ export default function HeatTreatmentJobWorkPage() {
                 Precision Induction Hardening & Heat Treatment Services
               </p>
               <p className="mt-4 max-w-2xl mx-auto text-base sm:text-lg text-gray-300">
-                Thakur Industries provides reliable heat treatment job work for steel components including shafts, gears, axles, and machine parts.
+                Thakur Industries provides heat treatment job work in Ludhiana for shafts, gears, axles, crankshafts and machine parts — 52–62 HRC, 2–4 day turnaround, since 2005.
               </p>
             </motion.div>
 
@@ -246,7 +250,7 @@ export default function HeatTreatmentJobWorkPage() {
                 </a>
               </Button>
               <Button asChild size="lg" variant="outline" className="w-full sm:w-auto h-auto py-4 px-8 text-base border-white text-white hover:bg-white hover:text-black font-black uppercase italic tracking-tight">
-                <Link href="/contact" className="flex items-center gap-2">
+                <Link href="/get-quote" className="flex items-center gap-2">
                   Get Free Quote <ArrowRight className="h-5 w-5" />
                 </Link>
               </Button>
@@ -299,6 +303,19 @@ export default function HeatTreatmentJobWorkPage() {
                     to improve hardness, wear resistance, and durability — raising surface hardness to 52–62 HRC while keeping the
                     core tough enough to absorb impact and vibration. We serve Ludhiana&apos;s automotive, tractor and engineering
                     OEM clusters with consistent, high-accuracy hardening for shafts, gears, axles, pinions and machine parts.
+                    Read more about our{' '}
+                    <Link href="/induction-heat-treatment" className="text-primary hover:underline font-bold">
+                      induction hardening services in Ludhiana
+                    </Link>
+                    , see how{' '}
+                    <Link href="/induction-hardening-cost" className="text-primary hover:underline font-bold">
+                      job work cost per kg
+                    </Link>{' '}
+                    is calculated, or{' '}
+                    <Link href="/get-quote" className="text-primary hover:underline font-bold">
+                      send your drawing for a quote
+                    </Link>
+                    .
                   </p>
                   <ul className="grid grid-cols-1 gap-3">
                     {['Induction Hardening', 'Surface Hardening', 'Case Hardening'].map((item) => (

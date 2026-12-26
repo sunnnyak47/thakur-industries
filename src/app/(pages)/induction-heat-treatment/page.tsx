@@ -214,7 +214,7 @@ export default function PillarPage() {
           <PageHeader
             title="Induction Hardening Services in"
             highlightedWord="Ludhiana"
-            description="The definitive guide to precision metal hardening for automotive, agricultural, and industrial components in Punjab — 52–62 HRC localized surface hardening with zero distortion."
+            description="Induction hardening job work in Ludhiana for gears, shafts, crankshafts and bearings — 52–62 HRC, ISO 9001 certified, drawing-based quote within 24 hours."
             className="text-center !pt-6"
           />
 
@@ -254,7 +254,7 @@ export default function PillarPage() {
                 </a>
               </Button>
               <Button asChild size="lg" variant="outline" className="w-full sm:w-auto font-black uppercase italic tracking-tight border-primary text-primary hover:bg-primary hover:text-primary-foreground">
-                <Link href="/contact" className="flex items-center gap-2">
+                <Link href="/get-quote" className="flex items-center gap-2">
                   Get Free Quote <ArrowRight className="h-5 w-5" />
                 </Link>
               </Button>
@@ -274,7 +274,15 @@ export default function PillarPage() {
               <strong>{SITE_NAME}</strong>, our localized surface hardening job work raises steel surfaces to 52–62 HRC
               while keeping the core tough and ductile. We serve the automotive, tractor and heavy-engineering OEM
               clusters of Ludhiana and Delhi NCR with consistent, high-accuracy hardening for gears, shafts, crankshafts,
-              bearings, pinions and splines.
+              bearings, pinions and splines. Outsourcing your hardening? See our{' '}
+              <Link href="/heat-treatment-job-work" className="text-primary hover:underline font-bold">
+                heat treatment job work
+              </Link>{' '}
+              process, or check how{' '}
+              <Link href="/induction-hardening-cost" className="text-primary hover:underline font-bold">
+                induction hardening cost per kg
+              </Link>{' '}
+              is calculated before you send a drawing.
             </p>
           </motion.section>
 

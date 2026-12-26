@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 
-const TITLE = 'Contact Thakur Industries | Induction Hardening Quote Ludhiana';
+const TITLE = 'Contact Thakur Industries Ludhiana | Call & WhatsApp';
 const DESCRIPTION =
-  'Contact Thakur Industries for induction hardening job work in Ludhiana, Punjab. Send your drawing for an induction hardening rate per kg and get a rate within 24 hours.';
+  'Contact Thakur Industries, Ludhiana for heat treatment job work. Call 98158 22721 or WhatsApp your drawing — Mon–Sat 6 AM–11:30 PM, quote in 24 hours.';
 const URL = 'https://thakurindustries.in/contact';
 
 export const metadata: Metadata = {

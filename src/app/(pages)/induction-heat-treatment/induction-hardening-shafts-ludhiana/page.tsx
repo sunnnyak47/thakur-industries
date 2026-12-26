@@ -211,7 +211,7 @@ export default function ShaftHardeningSEOPage() {
                 </a>
               </Button>
               <Button asChild size="lg" variant="outline" className="w-full sm:w-auto font-black uppercase italic tracking-tight border-primary text-primary hover:bg-primary hover:text-primary-foreground">
-                <Link href="/contact" className="flex items-center gap-2">
+                <Link href="/get-quote" className="flex items-center gap-2">
                   Get Free Quote <ArrowRight className="h-5 w-5" />
                 </Link>
               </Button>
@@ -653,7 +653,7 @@ export default function ShaftHardeningSEOPage() {
           <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="flex-1 flex items-center justify-center gap-2 bg-[#25D366] text-white font-black uppercase text-xs py-3 rounded-lg">
             <MessageSquare className="h-4 w-4" /> WhatsApp
           </a>
-          <a href="/contact" className="flex-1 flex items-center justify-center gap-2 bg-secondary text-foreground font-black uppercase text-xs py-3 rounded-lg border border-border">
+          <a href="/get-quote" className="flex-1 flex items-center justify-center gap-2 bg-secondary text-foreground font-black uppercase text-xs py-3 rounded-lg border border-border">
             Quote
           </a>
         </div>

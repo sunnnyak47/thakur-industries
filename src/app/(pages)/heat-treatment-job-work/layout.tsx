@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 const TITLE = 'Heat Treatment Job Work in Ludhiana | Thakur Industries';
 const DESCRIPTION =
-  'Heat treatment job work in Ludhiana, Punjab — induction hardening of shafts, gears & axles to 52–62 HRC. Per-kg rates. Send drawing for a free quote.';
+  'Heat treatment job work in Ludhiana, Punjab — shafts, gears & axles hardened to 52–62 HRC, 2–4 day turnaround. 4.7★ rated since 2005. Send your drawing.';
 const URL = 'https://thakurindustries.in/heat-treatment-job-work';
 
 export const metadata: Metadata = {

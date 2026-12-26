@@ -48,8 +48,8 @@ const WHATSAPP_URL =
 // accordion AND the FAQPage schema (kept in sync to avoid schema mismatch).
 const FAQ_ITEMS = [
   {
-    q: 'What is the induction hardening rate per kg in Ludhiana?',
-    a: 'The induction hardening rate per kg depends on component weight, geometry, required case depth, steel grade and order quantity. We price most job work on a per-kilogram or per-piece basis, with reduced rates for bulk and repeat OEM orders. Share your drawing and quantity for an exact heat treatment quote in Ludhiana within 24 hours.',
+    q: 'How do I get an induction hardening quote in Ludhiana?',
+    a: 'Call 98158 22721 or WhatsApp your component drawing, material grade, required HRC and case depth, and quantity to 79000 00776. We price job work per kilogram or per piece depending on weight, geometry, case depth, steel grade and quantity, and reply with an exact quote within 24 hours on working days.',
   },
   {
     q: 'How fast will I get a quote after I enquire?',
@@ -61,7 +61,7 @@ const FAQ_ITEMS = [
   },
   {
     q: 'What information should I include in my enquiry?',
-    a: 'For the fastest and most accurate induction hardening rate per kg, include your component drawing, material grade, required hardness (HRC) and case depth, quantity, and your delivery timeline. A simple photo and part description also works to get an indicative quote started.',
+    a: 'For the fastest and most accurate quote, include your component drawing, material grade, required hardness (HRC) and case depth, quantity, and your delivery timeline. A simple photo and part description also works to get an indicative quote started.',
   },
 ];
 

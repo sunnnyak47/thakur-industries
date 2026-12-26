@@ -23,28 +23,27 @@ import { BreadcrumbJsonLd } from '@/components/shared/BreadcrumbJsonLd';
 import { SITE_NAME, SITE_URL, SITE_PHONE_NUMBER, SITE_WHATSAPP_NUMBER } from '@/lib/constants';
 import { CTASection } from '@/components/home/CTASection';
 
-const TITLE = 'Induction Hardening Rate Per Kg | Thakur Industries';
+const TITLE = 'Get a Hardening Quote in 24 Hours | Thakur Industries';
 const DESCRIPTION =
-  'Get induction hardening rate per kg for gears, shafts & crankshafts in Ludhiana, Punjab. Per-kg & per-piece job work pricing — free quote in 24 hours.';
+  'Send your component drawing for an induction hardening quote in Ludhiana, Punjab — exact per-kg or per-piece rate within 24 hours. WhatsApp or call now.';
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: '/get-quote' },
   keywords: [
-    'induction hardening rate per kg',
-    'heat treatment cost',
-    'hardening job work price',
-    'gear hardening rate',
-    'shaft hardening rate per kg',
-    'induction hardening cost India',
-    'case hardening rate Ludhiana',
-    'heat treatment job work quotation Punjab',
+    'induction hardening quote Ludhiana',
+    'heat treatment quotation Punjab',
+    'send drawing for hardening quote',
+    'gear hardening quote',
+    'shaft hardening quote Ludhiana',
+    'case hardening quotation',
+    'heat treatment job work enquiry',
   ],
   openGraph: {
-    title: 'Induction Hardening Rate Per Kg & Free Quote | Thakur Industries Ludhiana',
+    title: 'Get an Induction Hardening Quote in 24 Hours | Thakur Industries',
     description:
-      'Per-kg & per-piece induction hardening job work rates in Ludhiana, Punjab. Bulk discounts and a free quote within 24 hours.',
+      'Send your drawing for an exact induction hardening quote in Ludhiana, Punjab — per-kg or per-piece rate within 24 hours.',
     url: `${SITE_URL}/get-quote`,
     siteName: SITE_NAME,
     locale: 'en_IN',
@@ -52,16 +51,16 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Induction Hardening Rate Per Kg & Free Quote | Thakur Industries',
+    title: 'Get a Hardening Quote in 24 Hours | Thakur Industries',
     description:
-      'Transparent per-kg induction hardening job work pricing in Ludhiana, Punjab. Free quote within 24 hours.',
+      'WhatsApp your component drawing and get an exact hardening quote within 24 hours — Thakur Industries, Ludhiana.',
   },
 };
 
 const WHATSAPP_URL =
   `https://wa.me/${SITE_WHATSAPP_NUMBER.replace(/\D/g, '')}?text=` +
   encodeURIComponent(
-    'Hello, please send me your induction hardening rate per kg. Component: ___ Material: ___ Weight/Qty: ___ Required HRC & case depth: ___',
+    'Hello, I need an induction hardening quote. Component: ___ Material: ___ Weight/Qty: ___ Required HRC & case depth: ___ (drawing attached)',
   );
 
 const pricingFactors = [
@@ -259,9 +258,9 @@ export default function GetQuotePage() {
           </nav>
 
           <PageHeader
-            title="Get an Induction Hardening"
-            highlightedWord="Quote"
-            description="Transparent per-kg job work pricing for Punjab industries. Tell us your component, material, weight and quantity — we'll send a competitive quote within 24 hours."
+            title="Send Your Drawing, Get a"
+            highlightedWord="Quote in 24 Hours"
+            description="Induction hardening job work quote for Ludhiana and Punjab industries — share your component drawing, material, weight and quantity on WhatsApp or call, and get an exact rate within 24 hours."
             className="text-center !pt-6"
           />
 
@@ -282,7 +281,7 @@ export default function GetQuotePage() {
           <div className="relative h-52 md:h-64 rounded-3xl overflow-hidden mb-12 border border-primary/20 shadow-[0_0_30px_rgba(255,0,0,0.08)]">
             <Image
               src="/images/images/6.png"
-              alt="Induction hardening rate per kg job work — precision heat treatment in Ludhiana, Punjab"
+              alt="Send your drawing for an induction hardening quote — precision heat treatment in Ludhiana, Punjab"
               fill
               sizes="(max-width: 768px) 100vw, 1152px"
               className="object-cover"
@@ -318,37 +317,40 @@ export default function GetQuotePage() {
             </a>
           </div>
 
-          {/* How Induction Hardening Pricing Works — primary price-intent section */}
+          {/* What to send — transactional quote steps */}
           <section className="py-16 border-t border-border max-w-4xl mx-auto">
-            <p className="section-label text-center">// PRICING EXPLAINED //</p>
+            <p className="section-label text-center">// GET YOUR QUOTE //</p>
             <h2 className="text-3xl md:text-5xl font-black uppercase italic tracking-tighter mb-8 text-center leading-none">
-              How Induction Hardening <span className="text-primary">Pricing Works</span>
+              What to Send for an <span className="text-primary">Exact Quote</span>
             </h2>
             <div className="space-y-6 text-base md:text-lg text-muted-foreground font-medium leading-relaxed">
               <p>
-                The <strong>induction hardening rate per kg</strong> is the single most common way OEMs and workshops in Punjab budget
-                their heat-treatment job work. Rather than publishing one flat figure, we calculate every quote from the real cost
-                drivers of your part — component weight, required case depth, steel grade, geometry and order quantity — so you only
-                pay for the energy and cycle time your job actually needs.
+                For the fastest <strong>induction hardening quote in Ludhiana</strong>, WhatsApp us four things:
+                your <strong>component drawing</strong> (a photo of the part also works to start), the{' '}
+                <strong>material grade</strong> (EN8, EN19, EN24, 4140, 4340…), the <strong>weight and quantity</strong>,
+                and your required <strong>hardness (HRC) and case depth</strong>. We reply with an exact per-kg or
+                per-piece rate within <strong>24 hours</strong> on working days — no advance needed for a quotation.
               </p>
               <p>
-                For shafts, axles and heavy components, pricing is usually <strong>per kilogram</strong>, because weight directly tracks
-                the heating energy and cycle time involved. For gears, pinions, bearing races and small repeat parts, a{' '}
-                <strong>per-piece rate</strong> is often clearer and easier to plan around. We will recommend whichever basis gives you
-                the most predictable, competitive cost for your component mix.
+                Single trial pieces are welcome — there is <strong>no rigid minimum order quantity</strong> — and
+                bulk or repeat OEM lots get better rates with priority scheduling. Standard{' '}
+                <strong>turnaround is 2–4 working days</strong> after we receive your components and an approved
+                specification.
               </p>
               <p>
-                Quantity matters too. There is <strong>no rigid minimum order quantity (MOQ)</strong> — we accept single trial pieces as
-                well as multi-thousand-piece lots — but larger batches unlock meaningful <strong>bulk discounts</strong> on the per-kg
-                and per-piece rate. Regular production runs, OEM suppliers and export units receive our best pricing along with priority
-                scheduling. Standard <strong>turnaround is 2–4 working days</strong>, with urgent same-week processing available at a
-                priority rate.
-              </p>
-              <p>
-                To keep things honest, we do not advertise fixed published rates that could mislead — the right number depends on your
-                exact drawing. Share your component, material grade, weight and quantity and we will return an exact{' '}
-                <strong>induction hardening rate per kg</strong> (or per piece) within 24 hours. You can review the specific factors that
-                shape your quote below.
+                Want to understand the pricing first? See how{' '}
+                <Link href="/induction-hardening-cost" className="text-primary hover:underline font-bold">
+                  induction hardening cost per kg
+                </Link>{' '}
+                is calculated, read about our{' '}
+                <Link href="/heat-treatment-job-work" className="text-primary hover:underline font-bold">
+                  heat treatment job work
+                </Link>{' '}
+                process, or explore{' '}
+                <Link href="/induction-heat-treatment" className="text-primary hover:underline font-bold">
+                  induction hardening services in Ludhiana
+                </Link>
+                .
               </p>
             </div>
           </section>

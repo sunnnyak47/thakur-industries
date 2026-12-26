@@ -15,9 +15,9 @@ import { Faq } from '@/components/home/Faq';
 import { JsonLd } from '@/components/shared/JsonLd';
 import { SITE_NAME, SITE_URL, SITE_PHONE_NUMBER } from '@/lib/constants';
 
-const TITLE = 'Induction Hardening Company in Ludhiana | Thakur Industries';
+const TITLE = 'Induction Hardening Job Work in Ludhiana | Thakur Industries';
 const DESCRIPTION =
-  'Induction hardening job work in Ludhiana for gears, shafts & crankshafts. Case hardening for Punjab industries — send your drawing for a free quote.';
+  'Induction hardening & heat treatment job work in Ludhiana — gears, shafts, crankshafts to 52–62 HRC. 4.7★ rated, since 2005. Send drawing for a free quote.';
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -182,14 +182,29 @@ export default function Home() {
                 </Link>{' '}
                 for a same-day quotation.
               </p>
+              <p>
+                Planning a job? See our{' '}
+                <Link href="/heat-treatment-job-work" className="text-primary hover:underline font-bold">
+                  heat treatment job work in Ludhiana
+                </Link>
+                , check how{' '}
+                <Link href="/induction-hardening-cost" className="text-primary hover:underline font-bold">
+                  induction hardening cost per kg
+                </Link>{' '}
+                is calculated, or{' '}
+                <Link href="/get-quote" className="text-primary hover:underline font-bold">
+                  send your drawing for a quote within 24 hours
+                </Link>
+                .
+              </p>
             </div>
 
             {/* Trust strip — rating, ISO, experience */}
             <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
               {[
                 { icon: Star, label: '4.7★ · 72 Google Reviews' },
-                { icon: ShieldCheck, label: 'ISO-Grade Process' },
-                { icon: History, label: 'Trusted Across Punjab' },
+                { icon: ShieldCheck, label: 'ISO 9001 Certified' },
+                { icon: History, label: 'Since 2005' },
               ].map((badge) => (
                 <span
                   key={badge.label}
@@ -203,7 +218,7 @@ export default function Home() {
 
             <div className="mt-10 flex justify-center">
               <Link
-                href="/contact"
+                href="/get-quote"
                 className="inline-flex items-center gap-2 bg-primary text-primary-foreground font-black uppercase italic tracking-tight px-7 py-3.5 rounded-2xl hover:opacity-90 transition-opacity"
               >
                 Get a Free Quote <ArrowRight className="h-5 w-5" />

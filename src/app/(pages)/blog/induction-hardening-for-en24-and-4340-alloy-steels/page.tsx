@@ -150,7 +150,7 @@ export default function BlogPostPage() {
                 <p className="mt-2 text-muted-foreground">Contact {SITE_NAME}, Ludhiana for EN24 and 4340 alloy steel heat treatment job work. Specializing in precision induction hardening, polymer quenching, and metallurgical quality testing for all industrial components.</p>
                 <div className="mt-6 flex justify-center gap-4">
                     <Button asChild>
-                        <Link href="/contact">Contact Us <ArrowRight className="ml-2 h-4 w-4" /></Link>
+                        <Link href="/get-quote">Get a Hardening Quote <ArrowRight className="ml-2 h-4 w-4" /></Link>
                     </Button>
                     <Button asChild variant="outline">
                         <Link href="/material-heat-treatment">Explore Material Services</Link>
