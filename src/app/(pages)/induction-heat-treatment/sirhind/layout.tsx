@@ -19,6 +19,7 @@ export const metadata: Metadata = {
     'case hardening job work Sirhind',
   ],
   alternates: { canonical: '/induction-heat-treatment/sirhind' },
+  robots: { index: false, follow: true },
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,

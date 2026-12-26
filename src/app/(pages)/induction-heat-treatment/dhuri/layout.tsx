@@ -19,6 +19,7 @@ export const metadata: Metadata = {
     'gear and shaft hardening Dhuri',
   ],
   alternates: { canonical: '/induction-heat-treatment/dhuri' },
+  robots: { index: false, follow: true },
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,

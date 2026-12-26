@@ -19,6 +19,7 @@ export const metadata: Metadata = {
     'induction hardening job work Noida',
   ],
   alternates: { canonical: '/induction-heat-treatment/noida' },
+  robots: { index: false, follow: true },
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,

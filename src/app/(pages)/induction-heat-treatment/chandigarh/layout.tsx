@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 const TITLE = 'Induction Hardening in Chandigarh | Thakur Industries';
 const DESCRIPTION =
-  'Induction hardening in Chandigarh for the Mohali & Dera Bassi auto-parts and light-engineering belt — 45–62 HRC with certified reports. Scheduled pickup ~100 km from Ludhiana, 2–4 day turnaround. Send your drawing for a free quote.';
+  'Induction hardening in Chandigarh for the Mohali & Dera Bassi auto-parts and light-engineering belt — 52–62 HRC with certified reports. Scheduled pickup ~100 km from Ludhiana, 2–4 day turnaround. Send your drawing for a free quote.';
 const URL = 'https://thakurindustries.in/induction-heat-treatment/chandigarh';
 
 export const metadata: Metadata = {

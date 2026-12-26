@@ -19,6 +19,7 @@ export const metadata: Metadata = {
     'gear hardening Samrala',
   ],
   alternates: { canonical: '/induction-heat-treatment/samrala' },
+  robots: { index: false, follow: true },
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,

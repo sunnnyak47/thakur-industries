@@ -19,6 +19,7 @@ export const metadata: Metadata = {
     'shaft and gear hardening Sangrur',
   ],
   alternates: { canonical: '/induction-heat-treatment/malerkotla' },
+  robots: { index: false, follow: true },
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,

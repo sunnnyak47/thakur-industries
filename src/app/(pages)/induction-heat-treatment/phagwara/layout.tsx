@@ -14,6 +14,7 @@ export const metadata: Metadata = {
     'induction hardening Punjab',
   ],
   alternates: { canonical: '/induction-heat-treatment/phagwara' },
+  robots: { index: false, follow: true },
   openGraph: {
     title: 'Induction Hardening in Phagwara, Punjab | Thakur Industries',
     description:

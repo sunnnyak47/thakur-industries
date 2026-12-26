@@ -19,6 +19,7 @@ export const metadata: Metadata = {
     'Maruti supplier heat treatment',
   ],
   alternates: { canonical: '/induction-heat-treatment/gurugram' },
+  robots: { index: false, follow: true },
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,

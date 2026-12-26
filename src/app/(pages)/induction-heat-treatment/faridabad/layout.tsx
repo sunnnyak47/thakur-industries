@@ -20,6 +20,7 @@ export const metadata: Metadata = {
     'Tier-1 supplier heat treatment Haryana',
   ],
   alternates: { canonical: '/induction-heat-treatment/faridabad' },
+  robots: { index: false, follow: true },
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,

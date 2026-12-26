@@ -18,6 +18,7 @@ export const metadata: Metadata = {
     'induction hardening near Banga Phagwara',
   ],
   alternates: { canonical: '/induction-heat-treatment/nawanshahr' },
+  robots: { index: false, follow: true },
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,

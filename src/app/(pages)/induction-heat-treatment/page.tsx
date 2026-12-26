@@ -20,6 +20,7 @@ import {
   FileText,
   History,
   Settings,
+  MapPin,
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import PageHeader from '@/components/shared/PageHeader';
@@ -494,6 +495,45 @@ export default function PillarPage() {
                     className="p-8 bg-secondary/30 border border-border rounded-2xl transition-all hover:border-primary/50 flex flex-col items-center text-center shadow-sm h-full"
                   >
                     <link.icon className="h-8 w-8 text-primary mb-4" />
+                    <h3 className="font-black uppercase italic text-foreground group-hover:text-primary transition-colors text-sm">{link.title}</h3>
+                    <p className="text-xs text-muted-foreground mt-2">{link.label}</p>
+                  </motion.div>
+                </Link>
+              ))}
+            </div>
+          </section>
+
+          {/* Cities we serve — core Punjab clusters + 20% bucket */}
+          <section className="py-24 border-t border-border">
+            <motion.h2
+              className="text-2xl md:text-4xl font-black uppercase italic tracking-tighter mb-6 text-center"
+              variants={fadeInUp} initial="hidden" whileInView="visible" viewport={{ once: true }}
+            >
+              Cities We <span className="text-primary">Serve From Ludhiana</span>
+            </motion.h2>
+            <p className="text-center text-muted-foreground font-medium max-w-3xl mx-auto mb-12">
+              Our factory is in Ludhiana; manufacturers across Punjab send us job work with scheduled pickup and return
+              delivery. Pick your city for local industries, distance and logistics.
+            </p>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+              {[
+                { title: 'Induction Hardening in Mandi Gobindgarh', href: '/induction-heat-treatment/mandi-gobindgarh', label: 'Steel Town — mills & forging' },
+                { title: 'Induction Hardening in Jalandhar', href: '/induction-heat-treatment/jalandhar', label: 'Hand tools & implements' },
+                { title: 'Induction Hardening in Patiala', href: '/induction-heat-treatment/patiala', label: 'Auto & agri machinery' },
+                { title: 'Induction Hardening in Khanna', href: '/induction-heat-treatment/khanna', label: 'Rice mills & agro parts' },
+                { title: 'Heat Treatment near Focal Point Ludhiana', href: '/induction-heat-treatment/focal-point-ludhiana', label: 'Phases 1–8 industrial belt' },
+                { title: 'Induction Hardening in Sherpur Ludhiana', href: '/induction-heat-treatment/sherpur-ludhiana', label: 'Auto & cycle parts cluster' },
+                { title: 'Induction Hardening in Chandigarh', href: '/induction-heat-treatment/chandigarh', label: 'Mohali & Dera Bassi belt' },
+                { title: 'Induction Hardening in Panipat', href: '/induction-heat-treatment/panipat', label: 'Textile machinery parts' },
+                { title: 'Induction Hardening in Delhi', href: '/induction-heat-treatment/delhi', label: 'Freight consignments' },
+              ].map((link, i) => (
+                <Link key={i} href={link.href} className="group">
+                  <motion.div
+                    variants={scaleUp}
+                    whileHover={{ y: -5 }}
+                    className="p-8 bg-secondary/30 border border-border rounded-2xl transition-all hover:border-primary/50 flex flex-col items-center text-center shadow-sm h-full"
+                  >
+                    <MapPin className="h-8 w-8 text-primary mb-4" />
                     <h3 className="font-black uppercase italic text-foreground group-hover:text-primary transition-colors text-sm">{link.title}</h3>
                     <p className="text-xs text-muted-foreground mt-2">{link.label}</p>
                   </motion.div>

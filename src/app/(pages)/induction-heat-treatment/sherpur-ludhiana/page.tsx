@@ -119,7 +119,7 @@ export default function SherpurLudhianaPage() {
       priceCurrency: 'INR',
       availability: 'https://schema.org/InStock',
       description: 'Induction hardening job work priced per kg or per piece. Request a custom quotation.',
-      url: `${SITE_URL}/contact`,
+      url: `${SITE_URL}/get-quote`,
     },
   };
 
@@ -201,7 +201,7 @@ export default function SherpurLudhianaPage() {
                 </a>
               </Button>
               <Button asChild size="lg" variant="outline" className="w-full sm:w-auto font-black uppercase italic tracking-tight border-primary text-primary hover:bg-primary hover:text-primary-foreground">
-                <Link href="/contact" className="flex items-center gap-2">
+                <Link href="/get-quote" className="flex items-center gap-2">
                   Get Free Quote <ArrowRight className="h-5 w-5" />
                 </Link>
               </Button>
@@ -385,7 +385,7 @@ export default function SherpurLudhianaPage() {
                 <MapPin className="h-5 w-5" /> Sherpur, Ludhiana
               </div>
               <Button asChild className="w-full py-6 text-lg font-black uppercase italic mb-3">
-                <Link href="/contact">Book Sherpur Pickup</Link>
+                <Link href="/get-quote">Book Sherpur Pickup</Link>
               </Button>
               <a
                 href={WHATSAPP_URL}
@@ -465,6 +465,21 @@ export default function SherpurLudhianaPage() {
             </motion.div>
           </section>
 
+          {/* Buyer links — quote + job work hub */}
+          <div className="pb-4 text-center text-base text-muted-foreground font-medium max-w-3xl mx-auto">
+            <p>
+              Sending parts from Sherpur, Ludhiana? See how our 
+              <Link href="/heat-treatment-job-work" className="text-primary hover:underline font-bold">
+                heat treatment job work in Ludhiana
+              </Link> 
+              runs, then 
+              <Link href="/get-quote" className="text-primary hover:underline font-bold">
+                send your drawing for a hardening quote in 24 hours
+              </Link>
+              .
+            </p>
+          </div>
+
           {/* FAQ — synced with FAQPage schema */}
           <motion.section
             className="py-24 max-w-4xl mx-auto"
@@ -540,7 +555,7 @@ export default function SherpurLudhianaPage() {
           <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="flex-1 flex items-center justify-center gap-2 bg-[#25D366] text-white font-black uppercase text-xs py-3 rounded-lg">
             <MessageSquare className="h-4 w-4" /> WhatsApp
           </a>
-          <Link href="/contact" className="flex-1 flex items-center justify-center gap-2 bg-secondary text-foreground font-black uppercase text-xs py-3 rounded-lg border border-border">
+          <Link href="/get-quote" className="flex-1 flex items-center justify-center gap-2 bg-secondary text-foreground font-black uppercase text-xs py-3 rounded-lg border border-border">
             Quote
           </Link>
         </div>

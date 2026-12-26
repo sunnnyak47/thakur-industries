@@ -19,6 +19,7 @@ export const metadata: Metadata = {
     'gear hardening Ambala Haryana',
   ],
   alternates: { canonical: '/induction-heat-treatment/ambala' },
+  robots: { index: false, follow: true },
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,

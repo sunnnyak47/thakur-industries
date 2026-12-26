@@ -5,7 +5,7 @@ export const revalidate = 86400;
 
 // Static lastmod — update this date when site content changes materially.
 // (Previously build date, which made every URL look freshly changed daily.)
-const LAST_MODIFIED = '2026-12-25';
+const LAST_MODIFIED = '2026-12-26';
 
 const blogPosts = [
     'difference-between-hardening-and-tempering',
@@ -119,28 +119,16 @@ export async function GET() {
     '/induction-hardening-cost',
     '/oem-induction-hardening',
   ];
+  // Only core city pages are indexed; thin/duplicate city pages are noindex
+  // and deliberately kept out of the sitemap (see city pages batch, Dec 2026).
   const locationPaths = [
     '/induction-heat-treatment/mandi-gobindgarh',
     '/induction-heat-treatment/jalandhar',
     '/induction-heat-treatment/patiala',
     '/induction-heat-treatment/khanna',
-    '/induction-heat-treatment/phagwara',
-    '/induction-heat-treatment/nawanshahr',
-    '/induction-heat-treatment/malerkotla',
-    '/induction-heat-treatment/sangrur',
-    '/induction-heat-treatment/dhuri',
-    '/induction-heat-treatment/jagraon',
-    '/induction-heat-treatment/samrala',
-    '/induction-heat-treatment/sirhind',
-    '/induction-heat-treatment/dehlon',
-    '/induction-heat-treatment/ambala',
-    '/induction-heat-treatment/yamunanagar',
     '/induction-heat-treatment/panipat',
-    '/induction-heat-treatment/faridabad',
-    '/induction-heat-treatment/gurugram',
     '/induction-heat-treatment/chandigarh',
     '/induction-heat-treatment/delhi',
-    '/induction-heat-treatment/noida',
   ];
   const tier2Pages = [
     '/get-quote',

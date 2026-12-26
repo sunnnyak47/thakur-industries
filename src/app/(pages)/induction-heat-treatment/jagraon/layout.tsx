@@ -18,6 +18,7 @@ export const metadata: Metadata = {
     'gear and shaft hardening Jagraon',
   ],
   alternates: { canonical: '/induction-heat-treatment/jagraon' },
+  robots: { index: false, follow: true },
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,

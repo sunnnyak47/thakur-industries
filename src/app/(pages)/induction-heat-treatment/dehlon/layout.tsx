@@ -13,6 +13,7 @@ export const metadata: Metadata = {
     'induction hardening job work Ludhiana',
   ],
   alternates: { canonical: '/induction-heat-treatment/dehlon' },
+  robots: { index: false, follow: true },
   openGraph: {
     title: 'Induction Hardening in Dehlon, Ludhiana | Thakur Industries',
     description:

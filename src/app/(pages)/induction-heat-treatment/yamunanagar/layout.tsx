@@ -18,6 +18,7 @@ export const metadata: Metadata = {
     'hardening job work Yamunanagar',
   ],
   alternates: { canonical: '/induction-heat-treatment/yamunanagar' },
+  robots: { index: false, follow: true },
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,

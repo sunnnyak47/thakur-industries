@@ -81,7 +81,7 @@ const FAQ_ITEMS = [
   },
   {
     q: 'What surface hardness can you achieve?',
-    a: 'Typical induction-hardened surfaces reach 45–62 HRC depending on the steel grade and component. EN8, EN19 (4140) and EN24 (4340) parts achieve the upper end. Case depth is controlled to your drawing — usually 0.8–3.5 mm — with full Rockwell and case-depth verification.',
+    a: 'Typical induction-hardened surfaces reach 52–62 HRC depending on the steel grade and component. EN8, EN19 (4140) and EN24 (4340) parts achieve the upper end. Case depth is controlled to your drawing — usually 0.8–3.5 mm — with full Rockwell and case-depth verification.',
   },
   {
     q: 'What is the turnaround time for urgent orders from Chandigarh?',
@@ -109,7 +109,7 @@ export default function ChandigarhInductionHardeningPage() {
     serviceType: 'Induction Hardening & Heat Treatment',
     url: `${PAGE_URL}/`,
     description:
-      'Precision induction hardening job work for the Chandigarh tricity — Mohali and Dera Bassi auto-parts and light-engineering units. 45–62 HRC, controlled case depth, certified reports. Pickup ~100 km from Ludhiana, Punjab.',
+      'Precision induction hardening job work for the Chandigarh tricity — Mohali and Dera Bassi auto-parts and light-engineering units. 52–62 HRC, controlled case depth, certified reports. Pickup ~100 km from Ludhiana, Punjab.',
     provider: {
       '@type': 'LocalBusiness',
       name: SITE_NAME,
@@ -130,7 +130,7 @@ export default function ChandigarhInductionHardeningPage() {
       priceCurrency: 'INR',
       availability: 'https://schema.org/InStock',
       description: 'Induction hardening job work priced per kg or per piece. Request a custom quotation.',
-      url: `${SITE_URL}/contact`,
+      url: `${SITE_URL}/get-quote`,
     },
   };
 
@@ -172,7 +172,7 @@ export default function ChandigarhInductionHardeningPage() {
           <PageHeader
             title="Induction Hardening in"
             highlightedWord="Chandigarh"
-            description="Precision induction hardening job work for the Chandigarh tricity — serving the Mohali, Dera Bassi and Zirakpur auto-parts and light-engineering belt with 45–62 HRC, controlled case depth and certified hardness reports, just ~100 km from our Ludhiana facility."
+            description="Precision induction hardening job work for the Chandigarh tricity — serving the Mohali, Dera Bassi and Zirakpur auto-parts and light-engineering belt with 52–62 HRC, controlled case depth and certified hardness reports, just ~100 km from our Ludhiana facility."
             className="text-center !pt-6"
           />
 
@@ -186,7 +186,7 @@ export default function ChandigarhInductionHardeningPage() {
           >
             <div className="flex flex-wrap items-center justify-center gap-3">
               {[
-                { icon: Award, label: '45–62 HRC' },
+                { icon: Award, label: '52–62 HRC' },
                 { icon: Truck, label: '~100 km Pickup' },
                 { icon: Clock, label: '2–4 Day Turnaround' },
                 { icon: Star, label: '4.7★ · 72 Google Reviews' },
@@ -212,7 +212,7 @@ export default function ChandigarhInductionHardeningPage() {
                 </a>
               </Button>
               <Button asChild size="lg" variant="outline" className="w-full sm:w-auto font-black uppercase italic tracking-tight border-primary text-primary hover:bg-primary hover:text-primary-foreground">
-                <Link href="/contact" className="flex items-center gap-2">
+                <Link href="/get-quote" className="flex items-center gap-2">
                   Get Free Quote <ArrowRight className="h-5 w-5" />
                 </Link>
               </Button>
@@ -231,7 +231,7 @@ export default function ChandigarhInductionHardeningPage() {
               Looking for dependable <strong>induction hardening in Chandigarh</strong>? At <strong>{SITE_NAME}</strong>, we provide
               precision <strong>induction hardening and heat treatment</strong> for the Chandigarh tricity — the Mohali, Dera Bassi and
               Zirakpur belt of auto-component and light-engineering units. Our Ludhiana plant sits roughly 100 km away, so a single
-              scheduled pickup brings your shafts, gears, pins and machined parts in and returns them at 45–62 HRC with certified
+              scheduled pickup brings your shafts, gears, pins and machined parts in and returns them at 52–62 HRC with certified
               hardness and case-depth reports.
             </p>
           </motion.section>
@@ -305,7 +305,7 @@ export default function ChandigarhInductionHardeningPage() {
               <p>
                 <strong>Why tricity units choose us.</strong> Chandigarh-area buyers tend to be engineering-literate — they care about the
                 metallurgy, not just the price. We give them a controlled, repeatable process: induction heating tuned to the exact band that
-                needs hardening, controlled quenching, and 45–62 HRC delivered batch after batch with the case depth held to drawing. Every lot
+                needs hardening, controlled quenching, and 52–62 HRC delivered batch after batch with the case depth held to drawing. Every lot
                 ships with Rockwell verification, case-depth checks and dimensional inspection, and traceable documentation that satisfies the
                 ISO/OEM and GMP-style audit needs common to Mohali&rsquo;s pharma-equipment and instrumentation suppliers. There is no rigid
                 minimum order, so a startup in the Mohali IT-and-electronics corridor can send a single prototype with the same confidence as a
@@ -377,7 +377,7 @@ export default function ChandigarhInductionHardeningPage() {
               <table className="w-full text-left">
                 <tbody className="text-sm md:text-base">
                   {[
-                    ['Surface Hardness', '45–62 HRC (grade dependent)'],
+                    ['Surface Hardness', '52–62 HRC (grade dependent)'],
                     ['Case Depth', '0.8 mm – 3.5 mm (controlled to spec)'],
                     ['Component Types', 'Shafts, gears, sprockets, pins, rods, bushes, fasteners'],
                     ['Steel Grades', 'EN8, EN19, EN24, 4140, 20MnCr5, EN36C'],
@@ -426,7 +426,7 @@ export default function ChandigarhInductionHardeningPage() {
                   <p>Induction hardening heats only the surface that needs to be hard, leaving the core tough. For tricity engineering parts that means:</p>
                   <ul className="space-y-4">
                     {[
-                      'Hard, wear-resistant skin at 45–62 HRC',
+                      'Hard, wear-resistant skin at 52–62 HRC',
                       'Tough ductile core that resists shock and fatigue',
                       'Minimal distortion versus full furnace hardening',
                       'Selective bands — harden the journal, not the whole shaft',
@@ -515,7 +515,7 @@ export default function ChandigarhInductionHardeningPage() {
               <div className="hidden md:block absolute top-8 left-1/3 right-1/3 h-0.5 bg-primary/20" />
               {[
                 { title: 'Share Drawing & Pickup', description: 'Send your component drawing on WhatsApp. We schedule a freight pickup from Mohali, Dera Bassi or Zirakpur on the Ludhiana corridor.' },
-                { title: 'Precision Induction Hardening', description: 'Components are induction-heated to 900–950 °C on the band that needs hardening, then controlled-quenched to 45–62 HRC.' },
+                { title: 'Precision Induction Hardening', description: 'Components are induction-heated to 900–950 °C on the band that needs hardening, then controlled-quenched to 52–62 HRC.' },
                 { title: 'Testing & Return', description: 'HRC and case-depth verification, dimensional inspection and certified reports — then return freight to the tricity, typically in 2–4 days.' },
               ].map((step, i) => (
                 <div key={i} className="flex flex-col items-center text-center gap-4 relative">
@@ -545,7 +545,7 @@ export default function ChandigarhInductionHardeningPage() {
               {[
                 { icon: MapPin, title: '~100 km Logistics', desc: 'Short, predictable NH-5 run from Ludhiana to the tricity.' },
                 { icon: ShieldCheck, title: 'Certified Reports', desc: 'HRC and case-depth documentation for OEM and GMP audits.' },
-                { icon: Award, title: 'Consistent 45–62 HRC', desc: 'Repeatable hardness on every batch, to drawing.' },
+                { icon: Award, title: 'Consistent 52–62 HRC', desc: 'Repeatable hardness on every batch, to drawing.' },
                 { icon: Clock, title: 'Fast Turnaround', desc: '2–4 day standard delivery keeps your line running.' },
               ].map((item, i) => (
                 <motion.div key={i} variants={scaleUp} className="flex flex-col items-center text-center p-6 bg-secondary/30 rounded-2xl border border-border">
@@ -588,6 +588,21 @@ export default function ChandigarhInductionHardeningPage() {
               ))}
             </div>
           </section>
+
+          {/* Buyer links — quote + job work hub */}
+          <div className="pb-4 text-center text-base text-muted-foreground font-medium max-w-3xl mx-auto">
+            <p>
+              Sending parts from Chandigarh? See how our 
+              <Link href="/heat-treatment-job-work" className="text-primary hover:underline font-bold">
+                heat treatment job work in Ludhiana
+              </Link> 
+              runs, then 
+              <Link href="/get-quote" className="text-primary hover:underline font-bold">
+                send your drawing for a hardening quote in 24 hours
+              </Link>
+              .
+            </p>
+          </div>
 
           {/* FAQ — synced with FAQPage schema */}
           <motion.section
@@ -639,7 +654,7 @@ export default function ChandigarhInductionHardeningPage() {
           <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="flex-1 flex items-center justify-center gap-2 bg-[#25D366] text-white font-black uppercase text-xs py-3 rounded-lg">
             <MessageSquare className="h-4 w-4" /> WhatsApp
           </a>
-          <a href="/contact" className="flex-1 flex items-center justify-center gap-2 bg-secondary text-foreground font-black uppercase text-xs py-3 rounded-lg border border-border">
+          <a href="/get-quote" className="flex-1 flex items-center justify-center gap-2 bg-secondary text-foreground font-black uppercase text-xs py-3 rounded-lg border border-border">
             Quote
           </a>
         </div>

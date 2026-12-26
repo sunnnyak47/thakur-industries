@@ -18,6 +18,7 @@ export const metadata: Metadata = {
     'cycle parts hardening Sangrur',
   ],
   alternates: { canonical: '/induction-heat-treatment/sangrur' },
+  robots: { index: false, follow: true },
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,
