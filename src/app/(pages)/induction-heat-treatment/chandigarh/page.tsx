@@ -189,7 +189,7 @@ export default function ChandigarhInductionHardeningPage() {
                 { icon: Award, label: '45–62 HRC' },
                 { icon: Truck, label: '~100 km Pickup' },
                 { icon: Clock, label: '2–4 Day Turnaround' },
-                { icon: Star, label: '4.8★ · 127 Reviews' },
+                { icon: Star, label: '4.7★ · 72 Google Reviews' },
               ].map((badge) => (
                 <span
                   key={badge.label}

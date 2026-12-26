@@ -288,7 +288,7 @@ export default function CaseHardeningPage() {
                 { icon: Award, label: '58–62 HRC' },
                 { icon: ShieldCheck, label: 'ISO 9001 Certified' },
                 { icon: Clock, label: '3–5 Day Turnaround' },
-                { icon: Star, label: '4.8★ · 127 Reviews' },
+                { icon: Star, label: '4.7★ · 72 Google Reviews' },
               ].map((badge) => (
                 <span
                   key={badge.label}

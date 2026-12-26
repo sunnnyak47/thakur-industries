@@ -179,7 +179,7 @@ export default function PhagwaraPage() {
                 { icon: MapPin, label: '45 km from Ludhiana' },
                 { icon: Award, label: '55–62 HRC' },
                 { icon: ShieldCheck, label: 'Certified Reports' },
-                { icon: Star, label: '4.8★ · 127 Reviews' },
+                { icon: Star, label: '4.7★ · 72 Google Reviews' },
               ].map((badge) => (
                 <span
                   key={badge.label}

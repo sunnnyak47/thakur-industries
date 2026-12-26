@@ -186,7 +186,7 @@ export default function PanipatInductionHardeningPage() {
                 { icon: Award, label: '52–62 HRC' },
                 { icon: ShieldCheck, label: 'Hardness Reports' },
                 { icon: Truck, label: '~190 km · Pickup' },
-                { icon: Star, label: '4.8★ · 127 Reviews' },
+                { icon: Star, label: '4.7★ · 72 Google Reviews' },
               ].map((badge) => (
                 <span
                   key={badge.label}

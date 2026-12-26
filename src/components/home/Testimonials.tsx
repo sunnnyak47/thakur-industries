@@ -173,9 +173,9 @@ export function Testimonials() {
                                 <Star key={i} className={`h-4 w-4 ${i <= 4 ? 'text-yellow-400 fill-yellow-400' : 'text-yellow-400 fill-yellow-400/40'}`} />
                             ))}
                         </div>
-                        <span className="font-black text-foreground text-sm">4.8 / 5</span>
+                        <span className="font-black text-foreground text-sm">4.7 / 5</span>
                         <span className="text-muted-foreground text-xs">·</span>
-                        <span className="text-muted-foreground text-xs font-medium">127+ verified client reviews</span>
+                        <span className="text-muted-foreground text-xs font-medium">72 Google reviews</span>
                     </div>
                     <p className="section-label text-center">// WHAT CLIENTS SAY //</p>
                     <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">

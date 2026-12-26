@@ -189,8 +189,8 @@ export default function ContactPage() {
       {
         '@type': 'OpeningHoursSpecification',
         dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
-        opens: '09:00',
-        closes: '19:00',
+        opens: '06:00',
+        closes: '23:30',
       },
     ],
   };
@@ -478,7 +478,7 @@ export default function ContactPage() {
              <div className="mt-8">
                 <h3 className="text-2xl font-bold">Business Hours</h3>
                  <div className="mt-4 space-y-2 text-muted-foreground">
-                    <p>Monday - Saturday: 9:00 AM – 7:00 PM</p>
+                    <p>Monday - Saturday: 6:00 AM – 11:30 PM</p>
                     <p>Sunday: Closed</p>
                  </div>
             </div>

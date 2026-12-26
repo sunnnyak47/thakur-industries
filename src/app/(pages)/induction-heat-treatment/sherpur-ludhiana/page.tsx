@@ -178,7 +178,7 @@ export default function SherpurLudhianaPage() {
                 { icon: Award, label: '58–62 HRC' },
                 { icon: ShieldCheck, label: 'HRC Test Reports' },
                 { icon: Truck, label: 'Same-Day City Pickup' },
-                { icon: Star, label: '4.8★ · 127 Reviews' },
+                { icon: Star, label: '4.7★ · 72 Google Reviews' },
               ].map((badge) => (
                 <span
                   key={badge.label}

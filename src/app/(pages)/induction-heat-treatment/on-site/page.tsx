@@ -186,7 +186,7 @@ export default function OnSiteHardeningPage() {
                 { icon: Truck, label: 'Mobile Units' },
                 { icon: ShieldCheck, label: 'Zero Transit Risk' },
                 { icon: Award, label: '58–62 HRC On-Site' },
-                { icon: Star, label: '4.8★ · 127 Reviews' },
+                { icon: Star, label: '4.7★ · 72 Google Reviews' },
               ].map((badge) => (
                 <span
                   key={badge.label}

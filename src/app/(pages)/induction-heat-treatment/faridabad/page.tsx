@@ -177,7 +177,7 @@ export default function FaridabadPage() {
                 { icon: Award, label: '58–62 HRC' },
                 { icon: ShieldCheck, label: 'OEM Documentation' },
                 { icon: Truck, label: 'Bulk Freight Consignments' },
-                { icon: Star, label: '4.8★ · 127 Reviews' },
+                { icon: Star, label: '4.7★ · 72 Google Reviews' },
               ].map((badge) => (
                 <span
                   key={badge.label}

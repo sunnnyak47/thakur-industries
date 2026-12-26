@@ -71,7 +71,7 @@ const trustBadges = [
   { icon: IndianRupee, label: 'Per-kg / Per-piece' },
   { icon: Clock, label: '2–4 Day Turnaround' },
   { icon: PackageCheck, label: 'No Minimum Order' },
-  { icon: Star, label: '4.8★ · 127 Reviews' },
+  { icon: Star, label: '4.7★ · 72 Google Reviews' },
 ];
 
 const costFactors = [
@@ -537,7 +537,7 @@ export default function InductionHardeningCostPage() {
             </div>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
               <span className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-tight text-muted-foreground">
-                <Award className="h-4 w-4 text-primary" /> 4.8★ from 127 reviews
+                <Award className="h-4 w-4 text-primary" /> 4.7★ from 72 Google reviews
               </span>
             </div>
           </section>

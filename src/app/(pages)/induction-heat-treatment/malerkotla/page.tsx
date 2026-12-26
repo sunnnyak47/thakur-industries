@@ -187,7 +187,7 @@ export default function MalerkotlaPage() {
                 { icon: Award, label: '55–62 HRC' },
                 { icon: ShieldCheck, label: 'Traceable Reports' },
                 { icon: Truck, label: '~55 km from Ludhiana' },
-                { icon: Star, label: '4.8★ · 127 Reviews' },
+                { icon: Star, label: '4.7★ · 72 Google Reviews' },
               ].map((badge) => (
                 <span
                   key={badge.label}

@@ -51,9 +51,9 @@ export function CTASection() {
               />
             ))}
           </div>
-          <span className="text-white font-black text-sm">4.8 / 5</span>
+          <span className="text-white font-black text-sm">4.7 / 5</span>
           <span className="text-gray-500 text-xs">·</span>
-          <span className="text-gray-300 text-xs font-medium">127+ verified client reviews</span>
+          <span className="text-gray-300 text-xs font-medium">72 Google reviews</span>
         </div>
 
         <h2 className="text-4xl md:text-6xl font-black tracking-tighter text-white mb-6 uppercase italic leading-none">

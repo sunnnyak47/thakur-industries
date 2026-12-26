@@ -202,7 +202,7 @@ export default function AgriculturalPage() {
                 { icon: Award, label: '52–60 HRC' },
                 { icon: ShieldCheck, label: 'OEM-Grade Process' },
                 { icon: Clock, label: '2–4 Day Turnaround' },
-                { icon: Star, label: '4.8★ · 127 Reviews' },
+                { icon: Star, label: '4.7★ · 72 Google Reviews' },
               ].map((badge) => (
                 <span
                   key={badge.label}

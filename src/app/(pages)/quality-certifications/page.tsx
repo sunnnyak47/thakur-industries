@@ -288,7 +288,7 @@ export default function QualityCertificationsPage() {
                 { icon: Award, label: 'ISO 9001' },
                 { icon: ShieldCheck, label: 'OEM Grade' },
                 { icon: FileText, label: 'HRC Report / Batch' },
-                { icon: Star, label: '4.8★ · 127 Reviews' },
+                { icon: Star, label: '4.7★ · 72 Google Reviews' },
               ].map((badge) => (
                 <span
                   key={badge.label}

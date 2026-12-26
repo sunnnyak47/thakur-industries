@@ -187,7 +187,7 @@ export default function JagraonPage() {
                 { icon: Award, label: '58–62 HRC' },
                 { icon: ShieldCheck, label: 'ISO 9001 Certified' },
                 { icon: Truck, label: '~35 km · Same District' },
-                { icon: Star, label: '4.8★ · 127 Reviews' },
+                { icon: Star, label: '4.7★ · 72 Google Reviews' },
               ].map((badge) => (
                 <span
                   key={badge.label}

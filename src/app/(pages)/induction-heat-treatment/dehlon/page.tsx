@@ -179,7 +179,7 @@ export default function DehlonPage() {
                 { icon: Award, label: '58–62 HRC' },
                 { icon: Truck, label: '~20 KM · Same-Day Pickup' },
                 { icon: Clock, label: '2–4 Day Turnaround' },
-                { icon: Star, label: '4.8★ · 127 Reviews' },
+                { icon: Star, label: '4.7★ · 72 Google Reviews' },
               ].map((badge) => (
                 <span
                   key={badge.label}

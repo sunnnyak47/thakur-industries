@@ -88,8 +88,8 @@ const localBusinessSchema = {
     {
       '@type': 'OpeningHoursSpecification',
       dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
-      opens: '09:00',
-      closes: '19:00',
+      opens: '06:00',
+      closes: '23:30',
     },
   ],
   areaServed: [
@@ -107,9 +107,9 @@ const localBusinessSchema = {
   ],
   aggregateRating: {
     '@type': 'AggregateRating',
-    ratingValue: '4.8',
+    ratingValue: '4.7',
     bestRating: '5',
-    reviewCount: '127',
+    reviewCount: '72',
   },
 };
 
@@ -187,7 +187,7 @@ export default function Home() {
             {/* Trust strip — rating, ISO, experience */}
             <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
               {[
-                { icon: Star, label: '4.8★ · 127 Reviews' },
+                { icon: Star, label: '4.7★ · 72 Google Reviews' },
                 { icon: ShieldCheck, label: 'ISO-Grade Process' },
                 { icon: History, label: 'Trusted Across Punjab' },
               ].map((badge) => (

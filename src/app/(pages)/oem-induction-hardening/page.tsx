@@ -240,7 +240,7 @@ export default function OemInductionHardeningPage() {
                 { icon: Boxes, label: 'Bulk Capacity' },
                 { icon: ShieldCheck, label: 'OEM-Grade Docs' },
                 { icon: Globe, label: 'Export Ready' },
-                { icon: Star, label: '4.8★ · 127 Reviews' },
+                { icon: Star, label: '4.7★ · 72 Google Reviews' },
               ].map((badge) => (
                 <span
                   key={badge.label}

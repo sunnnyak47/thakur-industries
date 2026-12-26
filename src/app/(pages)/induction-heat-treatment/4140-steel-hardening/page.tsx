@@ -179,7 +179,7 @@ export default function Steel4140Page() {
                 { icon: Award, label: '54–60 HRC' },
                 { icon: ShieldCheck, label: 'Certified Reports' },
                 { icon: Globe, label: 'OEM & Export' },
-                { icon: Star, label: '4.8★ · 127 Reviews' },
+                { icon: Star, label: '4.7★ · 72 Google Reviews' },
               ].map((badge) => (
                 <span
                   key={badge.label}

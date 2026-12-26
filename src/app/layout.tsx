@@ -91,8 +91,8 @@ const organizationSchema = {
     {
       '@type': 'OpeningHoursSpecification',
       dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
-      opens: '09:00',
-      closes: '19:00',
+      opens: '06:00',
+      closes: '23:30',
     },
   ],
   priceRange: '₹₹',
