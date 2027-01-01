@@ -5,52 +5,8 @@ import { Button } from '@/components/ui/button';
 import { Check, Factory, Award, ArrowRight } from 'lucide-react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { useEffect, useRef, useState } from 'react';
 import { usePrefersReducedMotion } from '@/hooks/use-prefers-reduced-motion';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-
-// ---------------------------------------------------------------------------
-// Countup hook — pure requestAnimationFrame + IntersectionObserver, no framer
-// ---------------------------------------------------------------------------
-function useCountUp(target: number, duration = 2000) {
-  const [count, setCount] = useState(0);
-  const ref = useRef<HTMLSpanElement>(null);
-  const hasAnimated = useRef(false);
-
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        if (entries[0].isIntersecting && !hasAnimated.current) {
-          hasAnimated.current = true;
-          const start = performance.now();
-
-          const tick = (now: number) => {
-            const elapsed = now - start;
-            const progress = Math.min(elapsed / duration, 1);
-            // easeOut cubic
-            const eased = 1 - Math.pow(1 - progress, 3);
-            setCount(Math.round(eased * target));
-            if (progress < 1) {
-              requestAnimationFrame(tick);
-            }
-          };
-
-          requestAnimationFrame(tick);
-          observer.disconnect();
-        }
-      },
-      { threshold: 0.3 }
-    );
-
-    observer.observe(el);
-    return () => observer.disconnect();
-  }, [target, duration]);
-
-  return { count, ref };
-}
 
 // ---------------------------------------------------------------------------
 // Stat data
@@ -60,57 +16,18 @@ const stats = [
       icon: Award,
       text: '20+ Years of Experience',
       desc: 'Delivering excellence in heat treatment since 2005.',
-      numericValue: 18,
-      suffix: '+',
-      label: 'Years of Experience',
     },
     {
       icon: Factory,
       text: 'ISO-Certified Process',
       desc: 'Ensuring consistent quality and precision in every job.',
-      numericValue: null,
-      suffix: '',
-      label: 'ISO-Certified Process',
     },
     {
       icon: Check,
-      text: '1000+ Components Monthly',
+      text: '5,00,000+ Components Monthly',
       desc: 'Trusted by leading manufacturers for high-volume work.',
-      numericValue: 1000,
-      suffix: '+',
-      label: 'Components Monthly',
     }
 ];
-
-// ---------------------------------------------------------------------------
-// Animated stat card — renders countup for cards that have a numericValue
-// ---------------------------------------------------------------------------
-function AnimatedStatText({
-  numericValue,
-  suffix,
-  label,
-  fullText,
-  prefersReducedMotion,
-}: {
-  numericValue: number | null;
-  suffix: string;
-  label: string;
-  fullText: string;
-  prefersReducedMotion: boolean;
-}) {
-  const { count, ref } = useCountUp(numericValue ?? 0, 2000);
-
-  if (numericValue === null || prefersReducedMotion) {
-    return <>{fullText}</>;
-  }
-
-  return (
-    <>
-      <span ref={ref}>{count}</span>
-      {suffix} {label}
-    </>
-  );
-}
 
 // ---------------------------------------------------------------------------
 // Framer variants (unchanged)
@@ -201,13 +118,7 @@ export function AboutSection() {
                 </div>
                 <div>
                   <h3 className="text-xl font-bold text-foreground uppercase italic tracking-tight">
-                    <AnimatedStatText
-                      numericValue={stat.numericValue}
-                      suffix={stat.suffix}
-                      label={stat.label}
-                      fullText={stat.text}
-                      prefersReducedMotion={prefersReducedMotion}
-                    />
+                    {stat.text}
                   </h3>
                   <p className="mt-2 text-muted-foreground">{stat.desc}</p>
                 </div>

@@ -122,7 +122,7 @@ const whyUs = [
 ];
 
 const trustBadges = [
-  { icon: Award, label: '25+ Years' },
+  { icon: Award, label: '20+ Years' },
   { icon: ShieldCheck, label: 'OEM-Grade Process' },
   { icon: Clock, label: 'Quote in 24 Hours' },
   { icon: Truck, label: 'Pickup Across Punjab' },

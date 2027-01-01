@@ -23,7 +23,7 @@ interface OgImageProps {
 
 const defaultStats = [
   { value: '55–62 HRC', label: 'Hardness' },
-  { value: '25+ Years', label: 'Experience' },
+  { value: '20+ Years', label: 'Experience' },
   { value: '500+ OEMs', label: 'Clients' },
   { value: '24 Hr', label: 'Quote' },
 ];

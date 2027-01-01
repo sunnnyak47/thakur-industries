@@ -285,7 +285,7 @@ export default function AgriculturalPage() {
                   { value: '52–60 HRC', label: 'Target Hardness' },
                   { value: '1–5mm', label: 'Case Depth' },
                   { value: '500+', label: 'Farm OEM Clients' },
-                  { value: '25+ Yrs', label: 'Agri Expertise' },
+                  { value: '20+ Yrs', label: 'Agri Expertise' },
                 ].map(stat => (
                   <div key={stat.label} className="p-4 bg-secondary/30 rounded-xl border border-border text-center">
                     <p className="text-2xl font-black text-primary italic">{stat.value}</p>
